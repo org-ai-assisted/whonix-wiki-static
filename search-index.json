@@ -482,6 +482,11 @@
     "u": "wiki/Dev/Build_Documentation/Physical_Isolation"
   },
   {
+    "d": "Instructions to build the Qubes-Whonix\u2122 Templates from source code using qubes-builderv2.",
+    "t": "Dev/Build Documentation/Qubes Template",
+    "u": "wiki/Dev/Build_Documentation/Qubes_Template"
+  },
+  {
     "d": "HowTo: Upgrade Whonix Deb Packages from Source Code",
     "t": "Dev/Build Documentation/Upgrading Derivative Deb Packages from Source Code",
     "u": "wiki/Dev/Build_Documentation/Upgrading_Derivative_Deb_Packages_from_Source_Code"
@@ -5917,6 +5922,11 @@
   },
   {
     "n": 1,
+    "t": "Special:BlankPage",
+    "u": "wiki/Special:BlankPage"
+  },
+  {
+    "n": 1,
     "t": "Special:DoubleRedirects",
     "u": "wiki/Special:DoubleRedirects"
   },
@@ -6324,6 +6334,11 @@
     "n": 1,
     "t": "Template:Build Documentation OpenPGP Verify the Source Code",
     "u": "wiki/Template:Build_Documentation_OpenPGP_Verify_the_Source_Code"
+  },
+  {
+    "n": 1,
+    "t": "Template:Build Documentation Qubes Template",
+    "u": "wiki/Template:Build_Documentation_Qubes_Template"
   },
   {
     "n": 1,
@@ -8589,6 +8604,11 @@
     "n": 1,
     "t": "Template:Version ledger live",
     "u": "wiki/Template:Version_ledger_live"
+  },
+  {
+    "n": 1,
+    "t": "Template:Version-fedora-build-qubes-template",
+    "u": "wiki/Template:Version-fedora-build-qubes-template"
   },
   {
     "n": 1,

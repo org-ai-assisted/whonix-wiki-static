@@ -319,6 +319,10 @@
     "d": "Security by Isolation. Using Whonix with Physical Isolation on Bare Metal for Better Security.",
     "t": "Dev/Build Documentation/Physical Isolation"
   },
+  "wiki/Dev/Build_Documentation/Qubes_Template": {
+    "d": "Instructions to build the Qubes-Whonix<sup>&amp;trade;</sup> Templates from source code using qubes-builderv2.",
+    "t": "Dev/Build Documentation/Qubes Template"
+  },
   "wiki/Dev/Build_Documentation/Upgrading_Derivative_Deb_Packages_from_Source_Code": {
     "d": "HowTo: Upgrade Whonix Deb Packages from Source Code",
     "t": "Dev/Build Documentation/Upgrading Derivative Deb Packages from Source Code"

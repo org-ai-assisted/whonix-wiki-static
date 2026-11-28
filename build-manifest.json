@@ -1,5 +1,5 @@
 {
-  "build_id": "2929c6b:641d7bcb:1790121600",
+  "build_id": "9ca9b0a:70da4853:1790121600",
   "complete": true,
   "pages": [
     "/",
@@ -84,6 +84,7 @@
     "/wiki/Dev/Build_Anonymity",
     "/wiki/Dev/Build_Documentation",
     "/wiki/Dev/Build_Documentation/Physical_Isolation",
+    "/wiki/Dev/Build_Documentation/Qubes_Template",
     "/wiki/Dev/Build_Documentation/Upgrading_Derivative_Deb_Packages_from_Source_Code",
     "/wiki/Dev/Build_Documentation/generic-package",
     "/wiki/Dev/Build_Documentation/generic-package/easy",

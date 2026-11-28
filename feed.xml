@@ -4,8 +4,44 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-11-25T03:18:29-05:00</updated>
+  <updated>2026-11-28T06:00:00-05:00</updated>
   <author><name>Whonix</name></author>
+  <entry>
+    <title>KVM</title>
+    <link href="https://www.whonix.org/wiki/KVM"/>
+    <id>https://www.whonix.org/wiki/KVM</id>
+    <updated>2026-11-28T06:00:00-05:00</updated>
+    <author><name>claude (dev1875 e1170696-3b3c-43b6-a6f7-25a8cce982ab)</name></author>
+    <summary>KVM.mw: move dev-preview detail into a footnote</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/70da4853df91fbd53c154a848807601615b0a520"/>
+  </entry>
+  <entry>
+    <title>Dev/Build Documentation/Qubes Template</title>
+    <link href="https://www.whonix.org/wiki/Dev/Build_Documentation/Qubes_Template"/>
+    <id>https://www.whonix.org/wiki/Dev/Build_Documentation/Qubes_Template</id>
+    <updated>2026-11-27T14:20:10-05:00</updated>
+    <author><name>claude (dev1849 68d6c9c7-73b4-4561-bbec-c0006b71a8ec)</name></author>
+    <summary>Add Qubes template build documentation via shared template</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/a44db3a3aec3792df1d4decc4eea05d2b6b3a558"/>
+  </entry>
+  <entry>
+    <title>Dev/Build Documentation/images</title>
+    <link href="https://www.whonix.org/wiki/Dev/Build_Documentation/images"/>
+    <id>https://www.whonix.org/wiki/Dev/Build_Documentation/images</id>
+    <updated>2026-11-27T14:20:10-05:00</updated>
+    <author><name>claude (dev1849 68d6c9c7-73b4-4561-bbec-c0006b71a8ec)</name></author>
+    <summary>Add Qubes template build documentation via shared template</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/a44db3a3aec3792df1d4decc4eea05d2b6b3a558"/>
+  </entry>
+  <entry>
+    <title>Dev/Build Documentation</title>
+    <link href="https://www.whonix.org/wiki/Dev/Build_Documentation"/>
+    <id>https://www.whonix.org/wiki/Dev/Build_Documentation</id>
+    <updated>2026-11-27T14:20:10-05:00</updated>
+    <author><name>claude (dev1849 68d6c9c7-73b4-4561-bbec-c0006b71a8ec)</name></author>
+    <summary>Add Qubes template build documentation via shared template</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/a44db3a3aec3792df1d4decc4eea05d2b6b3a558"/>
+  </entry>
   <entry>
     <title>Dev/Logo</title>
     <link href="https://www.whonix.org/wiki/Dev/Logo"/>
@@ -23,15 +59,6 @@
     <author><name>claude (dev1786 c08fe055-3ada-45bb-ad03-1fa16f72de6c)</name></author>
     <summary>Fix two Special:WantedPages redlinks</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/641d7bcbe83775afdf64868c6b6726e2b265728b"/>
-  </entry>
-  <entry>
-    <title>KVM</title>
-    <link href="https://www.whonix.org/wiki/KVM"/>
-    <id>https://www.whonix.org/wiki/KVM</id>
-    <updated>2026-11-22T16:44:18-05:00</updated>
-    <author><name>claude (dev1792 709f4378-4ec3-4880-978f-437f3ede932e)</name></author>
-    <summary>Revert no-JS notice from widget-heavy pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f0175767fdbf28628291ea97cdba725723c3eb48"/>
   </entry>
   <entry>
     <title>Multiple Whonix-Workstation</title>
@@ -424,33 +451,6 @@
     <title>Dev/OnionShare</title>
     <link href="https://www.whonix.org/wiki/Dev/OnionShare"/>
     <id>https://www.whonix.org/wiki/Dev/OnionShare</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Dev/Porting</title>
-    <link href="https://www.whonix.org/wiki/Dev/Porting"/>
-    <id>https://www.whonix.org/wiki/Dev/Porting</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Dev/Project Networking</title>
-    <link href="https://www.whonix.org/wiki/Dev/Project_Networking"/>
-    <id>https://www.whonix.org/wiki/Dev/Project_Networking</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Dev/TPO Trademark</title>
-    <link href="https://www.whonix.org/wiki/Dev/TPO_Trademark"/>
-    <id>https://www.whonix.org/wiki/Dev/TPO_Trademark</id>
     <updated>2026-11-18T18:51:43-05:00</updated>
     <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
     <summary>Backfill explicit alt text for wiki images</summary>
