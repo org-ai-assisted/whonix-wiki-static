@@ -421,7 +421,7 @@ img.media-sized:not(.media-figure)[width][height] { contain: size; }
    (archive icon AND an inline [N] citation sharing the paragraph -- both keep their own sizing); the
    .link-icon is an <img>, not matched. At body line-height the ~25px box does not overlap, so a
    prose <p> carrying an external link is padded harmlessly; buttons keep their own sizing. */
-.wiki-content p:has(.ext-link-to-archive) a:not(sup a):not(.cta-button):not(.button):not(.pill):not(.download-button-v2):not(.hero-download-button) {
+.wiki-content p:has(.ext-link-to-archive) a:not(sup a):not(.cta-button):not(.button):not(.pill):not(.download-button-v2):not(.hero-download-button):not(.cell-link-solo) {
   padding-block: 3px;
 }
 /* Production wiki image-sizing classes ({{img-height-N}}): a logo sized by HEIGHT, width auto.
