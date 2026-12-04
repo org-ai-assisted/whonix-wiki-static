@@ -4,16 +4,16 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-11-28T06:00:00-05:00</updated>
+  <updated>2026-12-03T18:26:57-05:00</updated>
   <author><name>Whonix</name></author>
   <entry>
     <title>KVM</title>
     <link href="https://www.whonix.org/wiki/KVM"/>
     <id>https://www.whonix.org/wiki/KVM</id>
-    <updated>2026-11-28T06:00:00-05:00</updated>
-    <author><name>claude (dev1875 e1170696-3b3c-43b6-a6f7-25a8cce982ab)</name></author>
-    <summary>KVM.mw: move dev-preview detail into a footnote</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/70da4853df91fbd53c154a848807601615b0a520"/>
+    <updated>2026-12-03T18:26:57-05:00</updated>
+    <author><name>claude (dev1994 e94d20a8-581a-4a6b-9011-0dd5b7d9680a)</name></author>
+    <summary>Remove KVM shared-folder comparison table</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/db13e8204f744ef2f14be5f0db866f934663baf4"/>
   </entry>
   <entry>
     <title>Dev/Build Documentation/Qubes Template</title>
