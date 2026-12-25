@@ -18,7 +18,7 @@
   <url><loc>https://www.whonix.org/wiki/Anbox</loc><image:image><image:loc>https://www.whonix.org/media/orig/Anbox_apps_short.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Anon_Connection_Wizard</loc><image:image><image:loc>https://www.whonix.org/media/orig/Main_page.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Anonymity</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Anonymity-240aa150.jpg</image:loc></image:image></url>
-  <url><loc>https://www.whonix.org/wiki/Architecture_Support</loc><image:image><image:loc>https://www.whonix.org/media/orig/Architectures-combi-logo.svg</image:loc></image:image></url>
+  <url><loc>https://www.whonix.org/wiki/Architecture_Support</loc><image:image><image:loc>https://www.whonix.org/media/orig/Architectures-combi-logo.svg.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Architectures</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Architectures-21c482ba.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Art_Gallery</loc><image:image><image:loc>https://www.whonix.org/media/orig/Whonix-logo-standard-old-refinement-2021.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Backlogged</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Backlogged-0f80605e.jpg</image:loc></image:image></url>
@@ -63,7 +63,7 @@
   <url><loc>https://www.whonix.org/wiki/Connections_between_Gateway_and_Workstation</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Connections_between_Gateway_and_Workstation-58049004.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Contact</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Contact-2b5c3d26.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Contribute</loc><image:image><image:loc>https://www.whonix.org/media/orig/Computer_n_screen.png</image:loc></image:image></url>
-  <url><loc>https://www.whonix.org/wiki/Contributors</loc><image:image><image:loc>https://www.whonix.org/media/orig/Whonix-logo-text.svg</image:loc></image:image></url>
+  <url><loc>https://www.whonix.org/wiki/Contributors</loc><image:image><image:loc>https://www.whonix.org/media/orig/Whonix-logo-text.svg.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Cookie_Policy</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Cookie_Policy-ee290b3d.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Copyright</loc><image:image><image:loc>https://www.whonix.org/media/orig/C.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Corridor</loc><image:image><image:loc>https://www.whonix.org/media/orig/Corridor.jpg</image:loc></image:image></url>
@@ -240,7 +240,7 @@
   <url><loc>https://www.whonix.org/wiki/Imprint</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Imprint-d198ed30.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Install_Software</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Install_Software-2379030c.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Install_Tor_Browser_Outside_of_Whonix</loc><image:image><image:loc>https://www.whonix.org/media/orig/Tbboutside.jpg</image:loc></image:image></url>
-  <url><loc>https://www.whonix.org/wiki/Intel_AMD64</loc><image:image><image:loc>https://www.whonix.org/media/orig/Intel-amd-combi-logo.svg</image:loc></image:image></url>
+  <url><loc>https://www.whonix.org/wiki/Intel_AMD64</loc><image:image><image:loc>https://www.whonix.org/media/orig/Intel-amd-combi-logo.svg.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Introduction</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Introduction-b605350b.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Investors</loc><image:image><image:loc>https://www.whonix.org/media/orig/Hunters-race-MYbhN8KaaEc-unsplash.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/JonDonym</loc><image:image><image:loc>https://www.whonix.org/media/orig/Logo.png</image:loc></image:image></url>
@@ -393,7 +393,7 @@
   <url><loc>https://www.whonix.org/wiki/Timezone</loc><image:image><image:loc>https://www.whonix.org/media/orig/Timezone123123451.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Tips_on_Remaining_Anonymous</loc><image:image><image:loc>https://www.whonix.org/media/cards/wiki-Tips_on_Remaining_Anonymous-e1bcbe1a.jpg</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Too_Difficult</loc><image:image><image:loc>https://www.whonix.org/media/orig/Too_difficult.png</image:loc></image:image></url>
-  <url><loc>https://www.whonix.org/wiki/Tor</loc><image:image><image:loc>https://www.whonix.org/media/orig/Iconfinder_tor_386502.svg</image:loc></image:image></url>
+  <url><loc>https://www.whonix.org/wiki/Tor</loc><image:image><image:loc>https://www.whonix.org/media/orig/Iconfinder_tor_386502.svg.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Tor-control-panel</loc><image:image><image:loc>https://www.whonix.org/media/orig/Tor-control-panel-control.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Tor-ctrl-observer</loc><image:image><image:loc>https://www.whonix.org/media/orig/TorControl12312.png</image:loc></image:image></url>
   <url><loc>https://www.whonix.org/wiki/Tor_Browser</loc><image:image><image:loc>https://www.whonix.org/media/orig/Torbrowser.png</image:loc></image:image></url>

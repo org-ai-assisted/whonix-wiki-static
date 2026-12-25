@@ -95,7 +95,7 @@
   },
   {
     "d": "Yes, Whonix can be installed on different architectures. Here's how.",
-    "img": "media/Architectures-combi-logo.svg?h=d6807c75",
+    "img": "media/thumb/Architectures-combi-logo.svg.png-128.webp?h=af768b56",
     "t": "Architecture Support",
     "u": "wiki/Architecture_Support"
   },
@@ -340,7 +340,7 @@
   },
   {
     "d": "Whonix Authorship. Code Contributors, Artistic Contributors, Other Contributors",
-    "img": "media/Whonix-logo-text.svg?h=9dd73e71",
+    "img": "media/thumb/Whonix-logo-text.svg.png-128.avif?h=3899281a",
     "t": "Contributors",
     "u": "wiki/Contributors"
   },
@@ -1543,13 +1543,13 @@
   },
   {
     "n": 1,
-    "t": "File:Arm64-logo.svg",
-    "u": "wiki/File:Arm64-logo.svg"
+    "t": "File:Arm64-logo.svg.png",
+    "u": "wiki/File:Arm64-logo.svg.png"
   },
   {
     "n": 1,
-    "t": "File:Assisted-by-ai-avatar.svg",
-    "u": "wiki/File:Assisted-by-ai-avatar.svg"
+    "t": "File:Assisted-by-ai-avatar.svg.png",
+    "u": "wiki/File:Assisted-by-ai-avatar.svg.png"
   },
   {
     "n": 1,
@@ -1808,8 +1808,8 @@
   },
   {
     "n": 1,
-    "t": "File:Clipart-gui.svg",
-    "u": "wiki/File:Clipart-gui.svg"
+    "t": "File:Clipart-gui.svg.png",
+    "u": "wiki/File:Clipart-gui.svg.png"
   },
   {
     "n": 1,
@@ -1823,8 +1823,8 @@
   },
   {
     "n": 1,
-    "t": "File:Coming-soon-icon.svg",
-    "u": "wiki/File:Coming-soon-icon.svg"
+    "t": "File:Coming-soon-icon.svg.png",
+    "u": "wiki/File:Coming-soon-icon.svg.png"
   },
   {
     "n": 1,
@@ -1903,8 +1903,8 @@
   },
   {
     "n": 1,
-    "t": "File:Debian-OpenLogo.svg",
-    "u": "wiki/File:Debian-OpenLogo.svg"
+    "t": "File:Debian-OpenLogo.svg.png",
+    "u": "wiki/File:Debian-OpenLogo.svg.png"
   },
   {
     "n": 1,
@@ -2233,8 +2233,8 @@
   },
   {
     "n": 1,
-    "t": "File:GnuPG-Logo.svg",
-    "u": "wiki/File:GnuPG-Logo.svg"
+    "t": "File:GnuPG-Logo.svg.png",
+    "u": "wiki/File:GnuPG-Logo.svg.png"
   },
   {
     "n": 1,
@@ -2283,8 +2283,8 @@
   },
   {
     "n": 1,
-    "t": "File:Hackintosh-logo.svg",
-    "u": "wiki/File:Hackintosh-logo.svg"
+    "t": "File:Hackintosh-logo.svg.png",
+    "u": "wiki/File:Hackintosh-logo.svg.png"
   },
   {
     "n": 1,
@@ -2468,8 +2468,8 @@
   },
   {
     "n": 1,
-    "t": "File:Iconfinder tor 386502.svg",
-    "u": "wiki/File:Iconfinder_tor_386502.svg"
+    "t": "File:Iconfinder tor 386502.svg.png",
+    "u": "wiki/File:Iconfinder_tor_386502.svg.png"
   },
   {
     "n": 1,
@@ -2503,8 +2503,8 @@
   },
   {
     "n": 1,
-    "t": "File:Intel-amd-combi-logo.svg",
-    "u": "wiki/File:Intel-amd-combi-logo.svg"
+    "t": "File:Intel-amd-combi-logo.svg.png",
+    "u": "wiki/File:Intel-amd-combi-logo.svg.png"
   },
   {
     "n": 1,
@@ -2563,23 +2563,23 @@
   },
   {
     "n": 1,
-    "t": "File:Kicksecure-icon-logo.svg",
-    "u": "wiki/File:Kicksecure-icon-logo.svg"
+    "t": "File:Kicksecure-icon-logo.svg.png",
+    "u": "wiki/File:Kicksecure-icon-logo.svg.png"
   },
   {
     "n": 1,
-    "t": "File:Kicksecure-image-seal.svg",
-    "u": "wiki/File:Kicksecure-image-seal.svg"
+    "t": "File:Kicksecure-image-seal.svg.png",
+    "u": "wiki/File:Kicksecure-image-seal.svg.png"
   },
   {
     "n": 1,
-    "t": "File:Kicksecure-logo-icon.svg",
-    "u": "wiki/File:Kicksecure-logo-icon.svg"
+    "t": "File:Kicksecure-logo-icon.svg.png",
+    "u": "wiki/File:Kicksecure-logo-icon.svg.png"
   },
   {
     "n": 1,
-    "t": "File:Kicksecure-logo-rectangle.svg",
-    "u": "wiki/File:Kicksecure-logo-rectangle.svg"
+    "t": "File:Kicksecure-logo-rectangle.svg.png",
+    "u": "wiki/File:Kicksecure-logo-rectangle.svg.png"
   },
   {
     "n": 1,
@@ -2833,8 +2833,8 @@
   },
   {
     "n": 1,
-    "t": "File:Noscript-logo-full.svg",
-    "u": "wiki/File:Noscript-logo-full.svg"
+    "t": "File:Noscript-logo-full.svg.png",
+    "u": "wiki/File:Noscript-logo-full.svg.png"
   },
   {
     "n": 1,
@@ -3023,8 +3023,8 @@
   },
   {
     "n": 1,
-    "t": "File:Ppc64-logo.svg",
-    "u": "wiki/File:Ppc64-logo.svg"
+    "t": "File:Ppc64-logo.svg.png",
+    "u": "wiki/File:Ppc64-logo.svg.png"
   },
   {
     "n": 1,
@@ -3173,8 +3173,8 @@
   },
   {
     "n": 1,
-    "t": "File:Raspberry-pi-logo.svg",
-    "u": "wiki/File:Raspberry-pi-logo.svg"
+    "t": "File:Raspberry-pi-logo.svg.png",
+    "u": "wiki/File:Raspberry-pi-logo.svg.png"
   },
   {
     "n": 1,
@@ -3258,8 +3258,8 @@
   },
   {
     "n": 1,
-    "t": "File:Riscv64-logo.svg",
-    "u": "wiki/File:Riscv64-logo.svg"
+    "t": "File:Riscv64-logo.svg.png",
+    "u": "wiki/File:Riscv64-logo.svg.png"
   },
   {
     "n": 1,
@@ -3335,6 +3335,11 @@
     "n": 1,
     "t": "File:Scurltorbrowser.png",
     "u": "wiki/File:Scurltorbrowser.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Sdebian-logo.svg.png",
+    "u": "wiki/File:Sdebian-logo.svg.png"
   },
   {
     "n": 1,
@@ -3623,8 +3628,8 @@
   },
   {
     "n": 1,
-    "t": "File:Systemd-logo.svg",
-    "u": "wiki/File:Systemd-logo.svg"
+    "t": "File:Systemd-logo.svg.png",
+    "u": "wiki/File:Systemd-logo.svg.png"
   },
   {
     "n": 1,
@@ -4443,13 +4448,13 @@
   },
   {
     "n": 1,
-    "t": "File:Whonix Profile Dark.svg",
-    "u": "wiki/File:Whonix_Profile_Dark.svg"
+    "t": "File:Whonix Profile Dark.svg.png",
+    "u": "wiki/File:Whonix_Profile_Dark.svg.png"
   },
   {
     "n": 1,
-    "t": "File:Whonix Profile Light.svg",
-    "u": "wiki/File:Whonix_Profile_Light.svg"
+    "t": "File:Whonix Profile Light.svg.png",
+    "u": "wiki/File:Whonix_Profile_Light.svg.png"
   },
   {
     "n": 1,
@@ -4773,8 +4778,8 @@
   },
   {
     "n": 1,
-    "t": "File:Whonix-logo-icon.svg",
-    "u": "wiki/File:Whonix-logo-icon.svg"
+    "t": "File:Whonix-logo-icon.svg.png",
+    "u": "wiki/File:Whonix-logo-icon.svg.png"
   },
   {
     "n": 1,
@@ -4783,8 +4788,8 @@
   },
   {
     "n": 1,
-    "t": "File:Whonix-logo-rectangle.svg",
-    "u": "wiki/File:Whonix-logo-rectangle.svg"
+    "t": "File:Whonix-logo-rectangle.svg.png",
+    "u": "wiki/File:Whonix-logo-rectangle.svg.png"
   },
   {
     "n": 1,
@@ -4793,8 +4798,8 @@
   },
   {
     "n": 1,
-    "t": "File:Whonix-logo-standard-bimi.svg",
-    "u": "wiki/File:Whonix-logo-standard-bimi.svg"
+    "t": "File:Whonix-logo-standard-bimi.svg.png",
+    "u": "wiki/File:Whonix-logo-standard-bimi.svg.png"
   },
   {
     "n": 1,
@@ -4803,8 +4808,8 @@
   },
   {
     "n": 1,
-    "t": "File:Whonix-logo-standard.svg",
-    "u": "wiki/File:Whonix-logo-standard.svg"
+    "t": "File:Whonix-logo-standard.svg.png",
+    "u": "wiki/File:Whonix-logo-standard.svg.png"
   },
   {
     "n": 1,
@@ -4813,8 +4818,8 @@
   },
   {
     "n": 1,
-    "t": "File:Whonix-logo-text.svg",
-    "u": "wiki/File:Whonix-logo-text.svg"
+    "t": "File:Whonix-logo-text.svg.png",
+    "u": "wiki/File:Whonix-logo-text.svg.png"
   },
   {
     "n": 1,
@@ -5048,8 +5053,8 @@
   },
   {
     "n": 1,
-    "t": "File:Yt-dlp.svg",
-    "u": "wiki/File:Yt-dlp.svg"
+    "t": "File:Yt-dlp.svg.png",
+    "u": "wiki/File:Yt-dlp.svg.png"
   },
   {
     "n": 1,
@@ -5214,7 +5219,7 @@
   },
   {
     "d": "Yes, Whonix can be installed on Intel / AMD64. Here's how.",
-    "img": "media/Intel-amd-combi-logo.svg?h=d7fc667f",
+    "img": "media/thumb/Intel-amd-combi-logo.svg.png-128.webp?h=f0cbeb97",
     "t": "Intel AMD64",
     "u": "wiki/Intel_AMD64"
   },
@@ -8742,6 +8747,11 @@
   },
   {
     "n": 1,
+    "t": "Template:Vulnerability mininav",
+    "u": "wiki/Template:Vulnerability_mininav"
+  },
+  {
+    "n": 1,
     "t": "Template:Vulnerability scope addendum",
     "u": "wiki/Template:Vulnerability_scope_addendum"
   },
@@ -8885,7 +8895,7 @@
   },
   {
     "d": "Notes about Tor (The Onion Router) on Log Analysis, Non-Persistent Entry Guards, Blacklist Certain Onion Services from Connecting, Additional SocksPorts, UDP and more.",
-    "img": "media/Iconfinder_tor_386502.svg?h=60b66c56",
+    "img": "media/thumb/Iconfinder_tor_386502.svg.png-128.avif?h=012b232d",
     "t": "Tor",
     "u": "wiki/Tor"
   },

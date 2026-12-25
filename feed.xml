@@ -4,8 +4,278 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-12-19T05:56:13-05:00</updated>
+  <updated>2026-12-25T02:48:46-05:00</updated>
   <author><name>Whonix</name></author>
+  <entry>
+    <title>Dev/research</title>
+    <link href="https://www.whonix.org/wiki/Dev/research"/>
+    <id>https://www.whonix.org/wiki/Dev/research</id>
+    <updated>2026-12-25T02:48:46-05:00</updated>
+    <author><name>claude (dev2261 9d20f12e-ac5c-411b-8d29-ff82d145fd30)</name></author>
+    <summary>Add Security Vulnerability Bug Reports section</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/2dd8113805a01aa32505e33f7a889eca52303232"/>
+  </entry>
+  <entry>
+    <title>Advanced Documentation</title>
+    <link href="https://www.whonix.org/wiki/Advanced_Documentation"/>
+    <id>https://www.whonix.org/wiki/Advanced_Documentation</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Contributors</title>
+    <link href="https://www.whonix.org/wiki/Contributors"/>
+    <id>https://www.whonix.org/wiki/Contributors</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Debian</title>
+    <link href="https://www.whonix.org/wiki/Debian"/>
+    <id>https://www.whonix.org/wiki/Debian</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Debian Packages</title>
+    <link href="https://www.whonix.org/wiki/Debian_Packages"/>
+    <id>https://www.whonix.org/wiki/Debian_Packages</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Dev/Logo</title>
+    <link href="https://www.whonix.org/wiki/Dev/Logo"/>
+    <id>https://www.whonix.org/wiki/Dev/Logo</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Dev/Porting</title>
+    <link href="https://www.whonix.org/wiki/Dev/Porting"/>
+    <id>https://www.whonix.org/wiki/Dev/Porting</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Dev/videos</title>
+    <link href="https://www.whonix.org/wiki/Dev/videos"/>
+    <id>https://www.whonix.org/wiki/Dev/videos</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Dev/wikitest</title>
+    <link href="https://www.whonix.org/wiki/Dev/wikitest"/>
+    <id>https://www.whonix.org/wiki/Dev/wikitest</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Documentation</title>
+    <link href="https://www.whonix.org/wiki/Documentation"/>
+    <id>https://www.whonix.org/wiki/Documentation</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Download</title>
+    <link href="https://www.whonix.org/wiki/Download"/>
+    <id>https://www.whonix.org/wiki/Download</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Homepage</title>
+    <link href="https://www.whonix.org/"/>
+    <id>https://www.whonix.org/</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Install Software</title>
+    <link href="https://www.whonix.org/wiki/Install_Software"/>
+    <id>https://www.whonix.org/wiki/Install_Software</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>KVM</title>
+    <link href="https://www.whonix.org/wiki/KVM"/>
+    <id>https://www.whonix.org/wiki/KVM</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>MacOS</title>
+    <link href="https://www.whonix.org/wiki/MacOS"/>
+    <id>https://www.whonix.org/wiki/MacOS</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Multiple Whonix-Workstation</title>
+    <link href="https://www.whonix.org/wiki/Multiple_Whonix-Workstation"/>
+    <id>https://www.whonix.org/wiki/Multiple_Whonix-Workstation</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Network Time Synchronization</title>
+    <link href="https://www.whonix.org/wiki/Network_Time_Synchronization"/>
+    <id>https://www.whonix.org/wiki/Network_Time_Synchronization</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Onionizing Repositories</title>
+    <link href="https://www.whonix.org/wiki/Onionizing_Repositories"/>
+    <id>https://www.whonix.org/wiki/Onionizing_Repositories</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Other Operating Systems</title>
+    <link href="https://www.whonix.org/wiki/Other_Operating_Systems"/>
+    <id>https://www.whonix.org/wiki/Other_Operating_Systems</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Qubes</title>
+    <link href="https://www.whonix.org/wiki/Qubes"/>
+    <id>https://www.whonix.org/wiki/Qubes</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>RAM</title>
+    <link href="https://www.whonix.org/wiki/RAM"/>
+    <id>https://www.whonix.org/wiki/RAM</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Timezone</title>
+    <link href="https://www.whonix.org/wiki/Timezone"/>
+    <id>https://www.whonix.org/wiki/Timezone</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Tor</title>
+    <link href="https://www.whonix.org/wiki/Tor"/>
+    <id>https://www.whonix.org/wiki/Tor</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Tor Browser</title>
+    <link href="https://www.whonix.org/wiki/Tor_Browser"/>
+    <id>https://www.whonix.org/wiki/Tor_Browser</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Trademark Policy</title>
+    <link href="https://www.whonix.org/wiki/Trademark_Policy"/>
+    <id>https://www.whonix.org/wiki/Trademark_Policy</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Tunnels/Connecting to SSH before Tor</title>
+    <link href="https://www.whonix.org/wiki/Tunnels/Connecting_to_SSH_before_Tor"/>
+    <id>https://www.whonix.org/wiki/Tunnels/Connecting_to_SSH_before_Tor</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>USB Installation</title>
+    <link href="https://www.whonix.org/wiki/USB_Installation"/>
+    <id>https://www.whonix.org/wiki/USB_Installation</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>Yt-dlp</title>
+    <link href="https://www.whonix.org/wiki/Yt-dlp"/>
+    <id>https://www.whonix.org/wiki/Yt-dlp</id>
+    <updated>2026-12-24T08:03:04-05:00</updated>
+    <author><name>claude (dev2212 3bf674e6-88b1-45a4-b0fb-f799bfb7f2c2)</name></author>
+    <summary>Convert content SVG embeds to .svg.png rasters</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/717eb07f6e3720754a4b63039fd742b9f70208e8"/>
+  </entry>
+  <entry>
+    <title>I2P</title>
+    <link href="https://www.whonix.org/wiki/I2P"/>
+    <id>https://www.whonix.org/wiki/I2P</id>
+    <updated>2026-12-22T07:53:27-05:00</updated>
+    <author><name>claude (dev2236 838adb9c-23a6-4487-a1d3-ff70170218a5)</name></author>
+    <summary>I2P: warn box requires a verifiable key, not any republish</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f4495ae5693ed1dcec733613d5e778966282f571"/>
+  </entry>
+  <entry>
+    <title>Third Party Images</title>
+    <link href="https://www.whonix.org/wiki/Third_Party_Images"/>
+    <id>https://www.whonix.org/wiki/Third_Party_Images</id>
+    <updated>2026-12-19T12:13:37-05:00</updated>
+    <author><name>claude (dev2155 b83371d2-5a1e-462f-b44b-834d06ec27b5)</name></author>
+    <summary>Remove KS-canonical multi-wiki duplicates</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e9cdf50238e55140c0f5b5eda6998e02236037a5"/>
+  </entry>
   <entry>
     <title>Bitcoin Core</title>
     <link href="https://www.whonix.org/wiki/Bitcoin_Core"/>
@@ -61,15 +331,6 @@
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/409cea45a4727144cba996db4db8865f0bc18e93"/>
   </entry>
   <entry>
-    <title>Third Party Images</title>
-    <link href="https://www.whonix.org/wiki/Third_Party_Images"/>
-    <id>https://www.whonix.org/wiki/Third_Party_Images</id>
-    <updated>2026-12-04T16:40:56-05:00</updated>
-    <author><name>claude (dev2011 3604cac5-feae-4593-96d5-1a24f6854a66)</name></author>
-    <summary>Add assisted-by-ai bot avatar (CC0)</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/8e87cafba35c87c9e31e9250ff8396d0217ea086"/>
-  </entry>
-  <entry>
     <title>Design</title>
     <link href="https://www.whonix.org/wiki/Design"/>
     <id>https://www.whonix.org/wiki/Design</id>
@@ -86,15 +347,6 @@
     <author><name>claude (dev2011 3604cac5-feae-4593-96d5-1a24f6854a66)</name></author>
     <summary>Add Credits_mininav to credits pages</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/0e36d0bf3a0c3cf0954a67b0a3b5fe305e92d687"/>
-  </entry>
-  <entry>
-    <title>KVM</title>
-    <link href="https://www.whonix.org/wiki/KVM"/>
-    <id>https://www.whonix.org/wiki/KVM</id>
-    <updated>2026-12-04T10:42:25-05:00</updated>
-    <author><name>claude (dev1993 1faabea5-e986-47c0-a2d0-dff8389d9285)</name></author>
-    <summary>KVM: correct passt AppArmor fix causation</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/58972357f053b35774a192ea318f6ebede52d7a7"/>
   </entry>
   <entry>
     <title>Dev/Build Documentation/Qubes Template</title>
@@ -124,15 +376,6 @@
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/a44db3a3aec3792df1d4decc4eea05d2b6b3a558"/>
   </entry>
   <entry>
-    <title>Dev/Logo</title>
-    <link href="https://www.whonix.org/wiki/Dev/Logo"/>
-    <id>https://www.whonix.org/wiki/Dev/Logo</id>
-    <updated>2026-11-25T03:18:29-05:00</updated>
-    <author><name>claude (dev1786 c08fe055-3ada-45bb-ad03-1fa16f72de6c)</name></author>
-    <summary>Fix two Special:WantedPages redlinks</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/641d7bcbe83775afdf64868c6b6726e2b265728b"/>
-  </entry>
-  <entry>
     <title>Whonix versus VPNs</title>
     <link href="https://www.whonix.org/wiki/Whonix_versus_VPNs"/>
     <id>https://www.whonix.org/wiki/Whonix_versus_VPNs</id>
@@ -140,33 +383,6 @@
     <author><name>claude (dev1786 c08fe055-3ada-45bb-ad03-1fa16f72de6c)</name></author>
     <summary>Fix two Special:WantedPages redlinks</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/641d7bcbe83775afdf64868c6b6726e2b265728b"/>
-  </entry>
-  <entry>
-    <title>Multiple Whonix-Workstation</title>
-    <link href="https://www.whonix.org/wiki/Multiple_Whonix-Workstation"/>
-    <id>https://www.whonix.org/wiki/Multiple_Whonix-Workstation</id>
-    <updated>2026-11-22T16:44:18-05:00</updated>
-    <author><name>claude (dev1792 709f4378-4ec3-4880-978f-437f3ede932e)</name></author>
-    <summary>Revert no-JS notice from widget-heavy pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f0175767fdbf28628291ea97cdba725723c3eb48"/>
-  </entry>
-  <entry>
-    <title>Network Time Synchronization</title>
-    <link href="https://www.whonix.org/wiki/Network_Time_Synchronization"/>
-    <id>https://www.whonix.org/wiki/Network_Time_Synchronization</id>
-    <updated>2026-11-22T16:44:18-05:00</updated>
-    <author><name>claude (dev1792 709f4378-4ec3-4880-978f-437f3ede932e)</name></author>
-    <summary>Revert no-JS notice from widget-heavy pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f0175767fdbf28628291ea97cdba725723c3eb48"/>
-  </entry>
-  <entry>
-    <title>Other Operating Systems</title>
-    <link href="https://www.whonix.org/wiki/Other_Operating_Systems"/>
-    <id>https://www.whonix.org/wiki/Other_Operating_Systems</id>
-    <updated>2026-11-22T16:44:18-05:00</updated>
-    <author><name>claude (dev1792 709f4378-4ec3-4880-978f-437f3ede932e)</name></author>
-    <summary>Revert no-JS notice from widget-heavy pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f0175767fdbf28628291ea97cdba725723c3eb48"/>
   </entry>
   <entry>
     <title>Uninstall</title>
@@ -185,15 +401,6 @@
     <author><name>claude (dev1786 c08fe055-3ada-45bb-ad03-1fa16f72de6c)</name></author>
     <summary>VirtualBox: bigger figures, single step numbers</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/2eb1bf58b014543e5f3aa892753c7e83e35173eb"/>
-  </entry>
-  <entry>
-    <title>Dev/wikitest</title>
-    <link href="https://www.whonix.org/wiki/Dev/wikitest"/>
-    <id>https://www.whonix.org/wiki/Dev/wikitest</id>
-    <updated>2026-11-20T17:13:48-05:00</updated>
-    <author><name>claude (dev1745 b15a3554-be80-4db5-863e-3502fcaaaabc)</name></author>
-    <summary>Dev/wikitest: unify github test to KS taxonomy; refresh notes</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/53a258d7233a61dcb89af854f30948b899ceefd0"/>
   </entry>
   <entry>
     <title>Features</title>
@@ -244,213 +451,6 @@
     <title>Access Local Network or Host or Clearnet Internet from VM</title>
     <link href="https://www.whonix.org/wiki/Access_Local_Network_or_Host_or_Clearnet_Internet_from_VM"/>
     <id>https://www.whonix.org/wiki/Access_Local_Network_or_Host_or_Clearnet_Internet_from_VM</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Advanced Deanonymization Attacks</title>
-    <link href="https://www.whonix.org/wiki/Advanced_Deanonymization_Attacks"/>
-    <id>https://www.whonix.org/wiki/Advanced_Deanonymization_Attacks</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Advanced Documentation</title>
-    <link href="https://www.whonix.org/wiki/Advanced_Documentation"/>
-    <id>https://www.whonix.org/wiki/Advanced_Documentation</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Anbox</title>
-    <link href="https://www.whonix.org/wiki/Anbox"/>
-    <id>https://www.whonix.org/wiki/Anbox</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Anon Connection Wizard</title>
-    <link href="https://www.whonix.org/wiki/Anon_Connection_Wizard"/>
-    <id>https://www.whonix.org/wiki/Anon_Connection_Wizard</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Art Gallery</title>
-    <link href="https://www.whonix.org/wiki/Art_Gallery"/>
-    <id>https://www.whonix.org/wiki/Art_Gallery</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Bisq</title>
-    <link href="https://www.whonix.org/wiki/Bisq"/>
-    <id>https://www.whonix.org/wiki/Bisq</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>BitMessage</title>
-    <link href="https://www.whonix.org/wiki/BitMessage"/>
-    <id>https://www.whonix.org/wiki/BitMessage</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Bitcoin</title>
-    <link href="https://www.whonix.org/wiki/Bitcoin"/>
-    <id>https://www.whonix.org/wiki/Bitcoin</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Bridges</title>
-    <link href="https://www.whonix.org/wiki/Bridges"/>
-    <id>https://www.whonix.org/wiki/Bridges</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Browser Plugins</title>
-    <link href="https://www.whonix.org/wiki/Browser_Plugins"/>
-    <id>https://www.whonix.org/wiki/Browser_Plugins</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Browser Tests</title>
-    <link href="https://www.whonix.org/wiki/Browser_Tests"/>
-    <id>https://www.whonix.org/wiki/Browser_Tests</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Build Configuration</title>
-    <link href="https://www.whonix.org/wiki/Build_Configuration"/>
-    <id>https://www.whonix.org/wiki/Build_Configuration</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Chaining Anonymizing Gateways</title>
-    <link href="https://www.whonix.org/wiki/Chaining_Anonymizing_Gateways"/>
-    <id>https://www.whonix.org/wiki/Chaining_Anonymizing_Gateways</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Changelog</title>
-    <link href="https://www.whonix.org/wiki/Changelog"/>
-    <id>https://www.whonix.org/wiki/Changelog</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Chat</title>
-    <link href="https://www.whonix.org/wiki/Chat"/>
-    <id>https://www.whonix.org/wiki/Chat</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Chrome</title>
-    <link href="https://www.whonix.org/wiki/Chrome"/>
-    <id>https://www.whonix.org/wiki/Chrome</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Chromium</title>
-    <link href="https://www.whonix.org/wiki/Chromium"/>
-    <id>https://www.whonix.org/wiki/Chromium</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Common CLI Commands</title>
-    <link href="https://www.whonix.org/wiki/Common_CLI_Commands"/>
-    <id>https://www.whonix.org/wiki/Common_CLI_Commands</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Comparison of Whonix-Gateway and Whonix-Workstation</title>
-    <link href="https://www.whonix.org/wiki/Comparison_of_Whonix-Gateway_and_Whonix-Workstation"/>
-    <id>https://www.whonix.org/wiki/Comparison_of_Whonix-Gateway_and_Whonix-Workstation</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Comparison with Kicksecure</title>
-    <link href="https://www.whonix.org/wiki/Comparison_with_Kicksecure"/>
-    <id>https://www.whonix.org/wiki/Comparison_with_Kicksecure</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Contributors</title>
-    <link href="https://www.whonix.org/wiki/Contributors"/>
-    <id>https://www.whonix.org/wiki/Contributors</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Corridor</title>
-    <link href="https://www.whonix.org/wiki/Corridor"/>
-    <id>https://www.whonix.org/wiki/Corridor</id>
-    <updated>2026-11-18T18:51:43-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Backfill explicit alt text for wiki images</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/eb7c672ea4ea651714c400ad71ff6dc25e0671ae"/>
-  </entry>
-  <entry>
-    <title>Data Collection Techniques</title>
-    <link href="https://www.whonix.org/wiki/Data_Collection_Techniques"/>
-    <id>https://www.whonix.org/wiki/Data_Collection_Techniques</id>
     <updated>2026-11-18T18:51:43-05:00</updated>
     <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
     <summary>Backfill explicit alt text for wiki images</summary>
