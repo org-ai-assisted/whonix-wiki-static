@@ -1,5 +1,5 @@
 {
-  "build_id": "26601462:2dd81138:1797465600",
+  "build_id": "4d6a6a26:350913e9:1797465600",
   "complete": true,
   "pages": [
     "/",
@@ -480,6 +480,7 @@
     "/404.html",
     "/app.min.js",
     "/search-index.json",
+    "/style-offline.min.css",
     "/style.min.css",
     "/theme-init.min.js"
   ],
