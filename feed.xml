@@ -4,8 +4,35 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-12-26T11:04:35-05:00</updated>
+  <updated>2026-12-27T07:13:10-05:00</updated>
   <author><name>Whonix</name></author>
+  <entry>
+    <title>Docker</title>
+    <link href="https://www.whonix.org/wiki/Docker"/>
+    <id>https://www.whonix.org/wiki/Docker</id>
+    <updated>2026-12-27T07:13:10-05:00</updated>
+    <author><name>claude (dev2290 e6f826cc-811c-47e9-adde-0bbe019bbcd0)</name></author>
+    <summary>Fix sysctl override file, link Docker issue</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/6e62d592b1bcade1f3236120bdfa5c91db2726be"/>
+  </entry>
+  <entry>
+    <title>Whonix-Workstation Security Hardening</title>
+    <link href="https://www.whonix.org/wiki/Whonix-Workstation_Security_Hardening"/>
+    <id>https://www.whonix.org/wiki/Whonix-Workstation_Security_Hardening</id>
+    <updated>2026-12-27T07:13:10-05:00</updated>
+    <author><name>claude (dev2290 e6f826cc-811c-47e9-adde-0bbe019bbcd0)</name></author>
+    <summary>Fix sysctl override file, link Docker issue</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/6e62d592b1bcade1f3236120bdfa5c91db2726be"/>
+  </entry>
+  <entry>
+    <title>Offline Documentation</title>
+    <link href="https://www.whonix.org/wiki/Offline_Documentation"/>
+    <id>https://www.whonix.org/wiki/Offline_Documentation</id>
+    <updated>2026-12-27T01:17:27-05:00</updated>
+    <author><name>claude (dev2295 5b060c65-e653-41ee-839b-8faeb303d6dd)</name></author>
+    <summary>Port offline docs to the static wiki</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/bb57c6b5a14ccd33b91c22cb032835c017ceb61e"/>
+  </entry>
   <entry>
     <title>Terms of Service</title>
     <link href="https://www.whonix.org/wiki/Terms_of_Service"/>
@@ -424,33 +451,6 @@
     <title>Manually Create Whonix VM Settings</title>
     <link href="https://www.whonix.org/wiki/Manually_Create_Whonix_VM_Settings"/>
     <id>https://www.whonix.org/wiki/Manually_Create_Whonix_VM_Settings</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Manually Creating Whonix</title>
-    <link href="https://www.whonix.org/wiki/Manually_Creating_Whonix"/>
-    <id>https://www.whonix.org/wiki/Manually_Creating_Whonix</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Network Time Synchronization</title>
-    <link href="https://www.whonix.org/wiki/Network_Time_Synchronization"/>
-    <id>https://www.whonix.org/wiki/Network_Time_Synchronization</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>OnionShare</title>
-    <link href="https://www.whonix.org/wiki/OnionShare"/>
-    <id>https://www.whonix.org/wiki/OnionShare</id>
     <updated>2026-12-26T10:21:01-05:00</updated>
     <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
     <summary>Add a title to 70 book pages</summary>
