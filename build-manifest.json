@@ -1,5 +1,5 @@
 {
-  "build_id": "bd3eac9e:ce7ab4fe:1797465600",
+  "build_id": "c778a357:f308847c:1797465600",
   "complete": true,
   "pages": [
     "/",
@@ -479,6 +479,7 @@
   "required_assets": [
     "/404.html",
     "/app.min.js",
+    "/offline-data.js",
     "/search-index.json",
     "/style-offline.min.css",
     "/style.min.css",
