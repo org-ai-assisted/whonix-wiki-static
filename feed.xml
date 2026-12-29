@@ -4,8 +4,17 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-12-28T13:31:13-05:00</updated>
+  <updated>2026-12-28T20:35:27-05:00</updated>
   <author><name>Whonix</name></author>
+  <entry>
+    <title>Verify the images</title>
+    <link href="https://www.whonix.org/wiki/Verify_the_images"/>
+    <id>https://www.whonix.org/wiki/Verify_the_images</id>
+    <updated>2026-12-28T20:35:27-05:00</updated>
+    <author><name>claude (dev2323 cada720b-45f3-4bc2-a5a9-58424acd457f)</name></author>
+    <summary>Unlink the decorative macOS icon</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/db1085897619de2233e9314f287113150386ca72"/>
+  </entry>
   <entry>
     <title>Dev/wikitest</title>
     <link href="https://www.whonix.org/wiki/Dev/wikitest"/>
@@ -442,15 +451,6 @@
     <title>Dev/Redistribution</title>
     <link href="https://www.whonix.org/wiki/Dev/Redistribution"/>
     <id>https://www.whonix.org/wiki/Dev/Redistribution</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/STIG</title>
-    <link href="https://www.whonix.org/wiki/Dev/STIG"/>
-    <id>https://www.whonix.org/wiki/Dev/STIG</id>
     <updated>2026-12-26T10:21:01-05:00</updated>
     <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
     <summary>Add a title to 70 book pages</summary>

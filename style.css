@@ -2338,7 +2338,7 @@ code:empty { display: none; }
      margin). Wide children (code <pre>, tables) keep their own overflow-x:auto -> they SCROLL inside
      the narrower box, never clipped and never widening it. The cap only bites on wide viewports; a
      phone box is already < 100vw. Tab-widget panels opt out just below. */
-  max-width: calc(66ch + 2.75rem);
+  max-width: calc(66ch + 2.75rem); max-width: calc(round(down, 66ch, 1px) + 2.75rem);
 }
 /* Opt OUT of the box measure cap -- keep the full column:
    - the tab WIDGET, both levels: a panel (.tcc-section) and its controller
