@@ -3005,7 +3005,8 @@
   ready(function () {
     // Paint-, theme-, hash- and layout-critical: run immediately. Deferring these would flash
     // the stored theme, fail to open a hash-targeted tab/<details> on load, or shift layout
-    // after first paint (banners show/hide, the bottom-stack lift, the tab switcher).
+    // after first paint (banners show/hide, the bottom-stack lift, the tab switcher, the "show
+    // more" collapses). Layout that changes after the load event also makes a #fragment jump miss.
     initDarkMode();
     initOfflineIcons();
     // These hashchange handlers are the ONLY window-level listeners. Do NOT add an "unload" or
@@ -3025,15 +3026,16 @@
     initStageBanner();
     initBottomStackLift();
     initSitenotice();
+    initComparisonMore();
+    initEndorsementMore();
     // Everything else is interaction-driven and not needed at first paint -- defer to idle so
-    // its setup does not block the main thread during load. The two that mutate layout
-    // (code-select, table-expand) have reserved CSS space / matched wrapping so running late
-    // does not shift content.
+    // its setup does not block the main thread during load. The three that build boxes in the
+    // content (code-select, table-expand, wide-table rail) must not change its height: the CSS
+    // gives both states the same size.
     whenIdle(function () {
       initCopyButtons();
       initPagePrint();
       initExpandCollapseAll();
-      initComparisonMore();
       initBackToTop();
       initSearch();
       initFlyin();
@@ -3048,7 +3050,6 @@
       initHeadingReveal();
       initPopoverTether();
       initHeroVideo();
-      initEndorsementMore();
       initImageWarmAhead();
     });
   });
