@@ -4,16 +4,34 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-12-29T00:15:24-05:00</updated>
+  <updated>2026-12-29T06:10:01-05:00</updated>
   <author><name>Whonix</name></author>
+  <entry>
+    <title>Reporting Bugs</title>
+    <link href="https://www.whonix.org/wiki/Reporting_Bugs"/>
+    <id>https://www.whonix.org/wiki/Reporting_Bugs</id>
+    <updated>2026-12-29T06:10:01-05:00</updated>
+    <author><name>claude (dev2327 e4aaef62-2db6-4556-9f67-f7db1ba00b24)</name></author>
+    <summary>Use the shared vulnerability reporting page</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/0ffc2d00de9ff57cb0a2b4916518bf1555f80c61"/>
+  </entry>
+  <entry>
+    <title>Vulnerability Reporting and Handling Process</title>
+    <link href="https://www.whonix.org/wiki/Vulnerability_Reporting_and_Handling_Process"/>
+    <id>https://www.whonix.org/wiki/Vulnerability_Reporting_and_Handling_Process</id>
+    <updated>2026-12-29T06:10:01-05:00</updated>
+    <author><name>claude (dev2327 e4aaef62-2db6-4556-9f67-f7db1ba00b24)</name></author>
+    <summary>Use the shared vulnerability reporting page</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/0ffc2d00de9ff57cb0a2b4916518bf1555f80c61"/>
+  </entry>
   <entry>
     <title>Tor Browser</title>
     <link href="https://www.whonix.org/wiki/Tor_Browser"/>
     <id>https://www.whonix.org/wiki/Tor_Browser</id>
-    <updated>2026-12-29T00:15:24-05:00</updated>
+    <updated>2026-12-29T05:48:15-05:00</updated>
     <author><name>claude (dev2321 8f28715d-7398-42e2-aa94-5a942e61f7fa)</name></author>
-    <summary>State that Disposables are not affected</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/2cee16843f9a6b6ba993d4ecf47067be8e9e1cd2"/>
+    <summary>Tor Browser noexec: Disposables are affected</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/d7ba1573d02cd515dafe87bbd332f32598283c4b"/>
   </entry>
   <entry>
     <title>Tor Browser/Advanced Users</title>
@@ -433,24 +451,6 @@
     <title>Dev/MAC</title>
     <link href="https://www.whonix.org/wiki/Dev/MAC"/>
     <id>https://www.whonix.org/wiki/Dev/MAC</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Network Manager</title>
-    <link href="https://www.whonix.org/wiki/Dev/Network_Manager"/>
-    <id>https://www.whonix.org/wiki/Dev/Network_Manager</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/News</title>
-    <link href="https://www.whonix.org/wiki/Dev/News"/>
-    <id>https://www.whonix.org/wiki/Dev/News</id>
     <updated>2026-12-26T10:21:01-05:00</updated>
     <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
     <summary>Add a title to 70 book pages</summary>
