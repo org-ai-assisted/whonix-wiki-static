@@ -2033,7 +2033,7 @@ blockquote.quotation .blockquote-context img.author-image.logo-banner {
   cursor: pointer; display: inline-block; background: none; border: none; margin: 0;
   padding: 0; -webkit-appearance: none; appearance: none;
 }
-.code-select:not([data-button-image-src]) > .cbutton {
+.code-select > .cbutton:not(.cbutton-logo) {
   position: absolute; left: 8px; top: 2px; height: 25px; width: 27px; text-align: center;
   padding-top: 4px; border-radius: 5px; color: #5594c7; font-size: 16px;
 }
@@ -2053,11 +2053,15 @@ blockquote.quotation .blockquote-context img.author-image.logo-banner {
 .code-select.inline-style .code, .code-select.inline-style {
   width: auto; white-space: unset; overflow-wrap: break-word;
 }
-.code-select.breaklines-style .code, .code-select.breaklines-style { white-space: pre-line; }
-/* The logo button of a plain box stands on its own line; hold its place until app.js adds it. */
+.code-select.breaklines-style .code, .code-select.breaklines-style {
+  width: auto; white-space: pre-line; overflow-wrap: break-word;
+}
+/* The logo button of a plain box stands on its own line; hold its place until app.js adds it.
+   client-js: without script no button comes. */
 .code-select:not(.cs-image) > .cbutton-logo { display: block; }
-.code-select[data-button-image-src]:not(.cs-image, .js-fully-loaded)::before {
-  content: ""; display: block; height: 40px;
+.code-select:not(.cs-image) > .cbutton-logo > .cbutton-img { max-width: none; }
+.client-js .code-select[data-button-image-src]:not([data-button-image-src=""], .cs-image, .js-fully-loaded)::before {
+  content: ""; display: block; width: 40px; height: 40px;
 }
 /* Build-time syntax highlighting (Pygments token classes; codeselect lang=). Class-based,
    themed via --hl-* tokens so contrast holds in light AND dark; no inline style, no JS,

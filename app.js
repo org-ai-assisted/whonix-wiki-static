@@ -3009,6 +3009,9 @@
     // more" collapses). Layout that changes after the load event also makes a #fragment jump miss.
     initDarkMode();
     initOfflineIcons();
+    // Before openHashDetails and initTabs: those scroll to the #fragment target.
+    initComparisonMore();
+    initEndorsementMore();
     // These hashchange handlers are the ONLY window-level listeners. Do NOT add an "unload" or
     // "beforeunload" listener anywhere: either one makes the page ineligible for the back/forward
     // cache (bfcache), so a back navigation reloads instead of restoring instantly. Use
@@ -3026,8 +3029,6 @@
     initStageBanner();
     initBottomStackLift();
     initSitenotice();
-    initComparisonMore();
-    initEndorsementMore();
     // Everything else is interaction-driven and not needed at first paint -- defer to idle so
     // its setup does not block the main thread during load. The three that build boxes in the
     // content (code-select, table-expand, wide-table rail) must not change its height: the CSS
