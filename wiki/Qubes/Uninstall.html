@@ -37,9 +37,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../../media/Qubesunintall123123.png.avif?h=34b68a68" imagesrcset="../../media/thumb/Qubesunintall123123.png-160.avif?h=34b68a68 160w, ../../media/thumb/Qubesunintall123123.png-240.webp?h=34b68a68 240w, ../../media/thumb/Qubesunintall123123.png-250.webp?h=34b68a68 250w, ../../media/thumb/Qubesunintall123123.png-360.webp?h=34b68a68 360w, ../../media/thumb/Qubesunintall123123.png-480.avif?h=34b68a68 480w, ../../media/thumb/Qubesunintall123123.png-500.avif?h=34b68a68 500w, ../../media/thumb/Qubesunintall123123.png-600.avif?h=34b68a68 600w, ../../media/Qubesunintall123123.png.avif?h=34b68a68 640w" imagesizes="(max-width: 282px) calc(100vw - 32px), 250px">
 </head>
 <body class="site-whonix">
@@ -109,7 +109,7 @@ should be safe.</p>
 <p><span tabindex="0" class="code-select code-highlighted" data-code="qvm-template purge whonix-gateway-18">qvm-template<span class="w"> </span>purge<span class="w"> </span>whonix-gateway-18</span></p>
 <p><strong>4.</strong> Review the output.</p>
 <p>Sample output:</p>
-<pre tabindex="0" class="&quot;template-prebox&quot;"><code>This will completely remove the selected VM(s)...
+<pre tabindex="0" class="template-prebox"><code>This will completely remove the selected VM(s)...
   whonix-gateway-18
   sys-whonix
   anon-whonix
@@ -392,7 +392,8 @@ and <code>TemplateBasedHVM</code>. So the spelling of
 should be correct.</span></li>
 <li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3" aria-label="Jump up to footnote 3" title="Jump up">&#8593;</a></span> <span class="reference-text"><span tabindex="0" class="code-select code-highlighted" data-code="qvm-remove anon-whonix">qvm-remove<span class="w"> </span>anon-whonix</span></span></li>
 <li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4" aria-label="Jump up to footnote 4" title="Jump up">&#8593;</a></span> <span class="reference-text"><span tabindex="0" class="code-select code-highlighted" data-code="qvm-remove vm-name">qvm-remove<span class="w"> </span>vm-name</span></span></li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5" aria-label="Jump up to footnote 5" title="Jump up">&#8593;</a></span> <span class="reference-text">To revert this change, run: <span tabindex="0" class="code-select code-highlighted" data-code="qubes-prefs updatevm sys-firewall">qubes-prefs<span class="w"> </span>updatevm<span class="w"> </span>sys-firewall</span></span></li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5" aria-label="Jump up to footnote 5" title="Jump up">&#8593;</a></span> <span class="reference-text">To revert this change, run:
+<span tabindex="0" class="code-select code-highlighted" data-code="qubes-prefs updatevm sys-firewall">qubes-prefs<span class="w"> </span>updatevm<span class="w"> </span>sys-firewall</span></span></li>
 <li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6" aria-label="Jump up to footnote 6" title="Jump up">&#8593;</a></span> <span class="reference-text"><span tabindex="0" class="code-select code-highlighted" data-code="qubes-prefs --set vm-name netvm &quot;&quot;">qubes-prefs<span class="w"> </span>--set<span class="w"> </span>vm-name<span class="w"> </span>netvm<span class="w"> </span><span class="s2">&quot;&quot;</span></span></span></li>
 <li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7" aria-label="Jump up to footnote 7" title="Jump up">&#8593;</a></span> <span class="reference-text"><span tabindex="0" class="code-select code-highlighted" data-code="qvm-remove sys-whonix">qvm-remove<span class="w"> </span>sys-whonix</span></span></li>
 <li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8" aria-label="Jump up to footnote 8" title="Jump up">&#8593;</a></span> <span class="reference-text"><span tabindex="0" class="code-select code-highlighted" data-code="qvm-remove vm-name">qvm-remove<span class="w"> </span>vm-name</span></span></li>
@@ -403,9 +404,10 @@ should be correct.</span></li>
 </ul></div></li>
 <li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11" aria-label="Jump up to footnote 11" title="Jump up">&#8593;</a></span> <span class="reference-text"><span tabindex="0" class="code-select code-highlighted" data-code="qvm-shutdown vm-name">qvm-shutdown<span class="w"> </span>vm-name</span></span></li>
 <li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12" aria-label="Jump up to footnote 12" title="Jump up">&#8593;</a></span> <span class="reference-text"><span tabindex="0" class="code-select code-highlighted" data-code="qvm-prefs --set vm-name template dummy">qvm-prefs<span class="w"> </span>--set<span class="w"> </span>vm-name<span class="w"> </span>template<span class="w"> </span>dummy</span></span></li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13" aria-label="Jump up to footnote 13" title="Jump up">&#8593;</a></span> <span class="reference-text">The entries <span tabindex="0" class="code-select code-highlighted" data-code="$tag:whonix-updatevm $default allow,target=sys-whonix"><span class="nv">$tag</span>:whonix-updatevm<span class="w"> </span><span class="nv">$default</span><span class="w"> </span>allow,target<span class="o">=</span>sys-whonix</span> and
-<span tabindex="0" class="code-select code-highlighted" data-code="$tag:whonix-updatevm $anyvm deny"><span class="nv">$tag</span>:whonix-updatevm<span class="w"> </span><span class="nv">$anyvm</span><span class="w"> </span>deny</span> can remain. These will no longer have any effect
-once Qubes Templates are removed since no VM has the tag
+<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13" aria-label="Jump up to footnote 13" title="Jump up">&#8593;</a></span> <span class="reference-text">The entries
+<span tabindex="0" class="code-select code-highlighted" data-code="$tag:whonix-updatevm $default allow,target=sys-whonix"><span class="nv">$tag</span>:whonix-updatevm<span class="w"> </span><span class="nv">$default</span><span class="w"> </span>allow,target<span class="o">=</span>sys-whonix</span> and
+<span tabindex="0" class="code-select code-highlighted" data-code="$tag:whonix-updatevm $anyvm deny"><span class="nv">$tag</span>:whonix-updatevm<span class="w"> </span><span class="nv">$anyvm</span><span class="w"> </span>deny</span> can remain. These will no longer
+have any effect once Qubes Templates are removed since no VM has the tag
 <code>whonix-updatevm</code>.</span></li>
 <li id="cite_note-14"><span class="mw-cite-backlink">&#8593; <sup><a href="#cite_ref-14" aria-label="Jump up to citation 1 of footnote 14">1</a></sup> <sup><a href="#cite_ref-14-2" aria-label="Jump up to citation 2 of footnote 14">2</a></sup> <sup><a href="#cite_ref-14-3" aria-label="Jump up to citation 3 of footnote 14">3</a></sup></span> <div class="reference-text"><p>Note the matching syntax below and the effect of running
 <code>qubes-template-whonix-g*</code> or

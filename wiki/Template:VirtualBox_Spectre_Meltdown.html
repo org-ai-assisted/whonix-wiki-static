@@ -34,9 +34,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-whonix">
@@ -102,9 +102,10 @@ VBoxManage<span class="w"> </span>modifyvm<span class="w"> </span><span class="s
 VBoxManage<span class="w"> </span>modifyvm<span class="w"> </span><span class="s2">&quot;Whonix-Workstation&quot;</span><span class="w"> </span>--nestedpaging<span class="w"> </span>off
 VBoxManage<span class="w"> </span>modifyvm<span class="w"> </span><span class="s2">&quot;Whonix-Workstation&quot;</span><span class="w"> </span>--mds-clear-on-vm-entry<span class="w"> </span>on
 VBoxManage<span class="w"> </span>modifyvm<span class="w"> </span><span class="s2">&quot;Whonix-Workstation&quot;</span><span class="w"> </span>--mds-clear-on-sched<span class="w"> </span>on</span></p>
-<div class="admonition admonition-note cs-blue"><p class="admonition-title"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span class="admonition-label">Note</span></p><div class="admonition-body">These steps must be repeated for every VirtualBox VM, including <a href="./Multiple_Whonix-Workstation.html">multiple</a> and <a href="./Other_Operating_Systems.html">custom</a> VMs.</div></div><p> The above instructions only apply to the default
-VM names <span class="nowrap">Whonix-Gateway<sup>&#8482;</sup></span> and <span class="nowrap">Whonix-Workstation<sup>&#8482;</sup></span>.
-Therefore, if <a href="./Multiple_Whonix-Workstation.html">Multiple <span class="nowrap">Whonix-Workstation<sup>&#8482;</sup></span>s</a> and/or <a href="./Multiple_Whonix-Gateway.html">Multiple
+<div class="admonition admonition-note cs-blue"><p class="admonition-title"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span class="admonition-label">Note</span></p><div class="admonition-body">These steps must be repeated for every VirtualBox VM, including <a href="./Multiple_Whonix-Workstation.html">multiple</a> and <a href="./Other_Operating_Systems.html">custom</a> VMs.</div></div><p> The above instructions only apply
+to the default VM names <span class="nowrap">Whonix-Gateway<sup>&#8482;</sup></span> and
+<span class="nowrap">Whonix-Workstation<sup>&#8482;</sup></span>. Therefore, if <a href="./Multiple_Whonix-Workstation.html">Multiple
+<span class="nowrap">Whonix-Workstation<sup>&#8482;</sup></span>s</a> and/or <a href="./Multiple_Whonix-Gateway.html">Multiple
 <span class="nowrap">Whonix-Gateway<sup>&#8482;</sup></span>s</a> are configured, then repeat these
 instructions using the relevant name/s.</p>
 </div>
@@ -137,8 +138,8 @@ cache on scheduling EMT for guest execution. See Section 13.4.1, <img class="lin
 </p><blockquote><p>For users not concerned by this security issue, the default
 mitigation can be disabled using<br />
 <br />
-<span tabindex="0" class="code-select code-highlighted" data-code="VBoxManage modifyvm name --l1d-flush-on-sched off">VBoxManage<span class="w"> </span>modifyvm<span class="w"> </span>name<span class="w"> </span>--l1d-flush-on-sched<span class="w"> </span>off</span></p></blockquote><p> Since we want to enable the security feature we set
-<code>--l1d-flush-on-sched on</code>.</p></div></li>
+<span tabindex="0" class="code-select code-highlighted" data-code="VBoxManage modifyvm name --l1d-flush-on-sched off">VBoxManage<span class="w"> </span>modifyvm<span class="w"> </span>name<span class="w"> </span>--l1d-flush-on-sched<span class="w"> </span>off</span></p></blockquote><p> Since we want to enable the security
+feature we set <code>--l1d-flush-on-sched on</code>.</p></div></li>
 <li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7" aria-label="Jump up to footnote 7" title="Jump up">&#8593;</a></span> <div class="reference-text"><blockquote><p>--spec-ctrl on|off: This setting enables/disables exposing
 speculation control interfaces to the guest, provided they are available
 on the host. Depending on the host CPU and workload, enabling

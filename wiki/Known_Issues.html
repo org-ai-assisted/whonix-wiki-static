@@ -37,9 +37,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-whonix">
@@ -84,11 +84,13 @@ below.</p>
 <div class="info-box ">
 <p><strong>1.</strong> Modify
 <code>/etc/dpkg/origins/default</code>.</p>
-<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo unlink /etc/dpkg/origins/default">sudo<span class="w"> </span>unlink<span class="w"> </span>/etc/dpkg/origins/default</span> <span tabindex="0" class="code-select code-highlighted" data-code="sudo ln -s /etc/dpkg/origins/debian /etc/dpkg/origins/default">sudo<span class="w"> </span>ln<span class="w"> </span>-s<span class="w"> </span>/etc/dpkg/origins/debian<span class="w"> </span>/etc/dpkg/origins/default</span></p>
+<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo unlink /etc/dpkg/origins/default">sudo<span class="w"> </span>unlink<span class="w"> </span>/etc/dpkg/origins/default</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="sudo ln -s /etc/dpkg/origins/debian /etc/dpkg/origins/default">sudo<span class="w"> </span>ln<span class="w"> </span>-s<span class="w"> </span>/etc/dpkg/origins/debian<span class="w"> </span>/etc/dpkg/origins/default</span></p>
 <p><strong>2.</strong> Download the source package.</p>
 <p><span tabindex="0" class="code-select code-highlighted" data-code="apt source package">apt<span class="w"> </span><span class="nb">source</span><span class="w"> </span>package</span></p>
 <p><strong>3.</strong> Undo afterwards to prevent unexpected issues.</p>
-<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo unlink /etc/dpkg/origins/default">sudo<span class="w"> </span>unlink<span class="w"> </span>/etc/dpkg/origins/default</span> <span tabindex="0" class="code-select code-highlighted" data-code="sudo ln -s /etc/dpkg/origins/whonix /etc/dpkg/origins/default">sudo<span class="w"> </span>ln<span class="w"> </span>-s<span class="w"> </span>/etc/dpkg/origins/whonix<span class="w"> </span>/etc/dpkg/origins/default</span></p>
+<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo unlink /etc/dpkg/origins/default">sudo<span class="w"> </span>unlink<span class="w"> </span>/etc/dpkg/origins/default</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="sudo ln -s /etc/dpkg/origins/whonix /etc/dpkg/origins/default">sudo<span class="w"> </span>ln<span class="w"> </span>-s<span class="w"> </span>/etc/dpkg/origins/whonix<span class="w"> </span>/etc/dpkg/origins/default</span></p>
 </div>
 <h3 class="hvis2" id="Proxychains_Tor_Browser_Issue">Proxychains Tor Browser
 Issue<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Known_Issues.mw#L45" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the Proxychains Tor Browser Issue section on the wiki source" title="Edit the Proxychains Tor Browser Issue section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="Proxychains_Tor_Browser_Issue" data-sh-direct="https://www.whonix.org/wiki/Known_Issues#Proxychains_Tor_Browser_Issue" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FKnown_Issues%23Proxychains_Tor_Browser_Issue" data-sh-t="Proxychains%20Tor%20Browser%0AIssue" data-sh-aria="Proxychains Tor Browser Issue" data-sh-wiki="[[Known Issues#Proxychains_Tor_Browser_Issue|Proxychains Tor Browser
@@ -125,7 +127,8 @@ includes Whonix <a href="./KVM.html">KVM</a>, Whonix <a href="./VirtualBox.html"
 <p>If the device auto mounter is broken, see if <code>Start menu</code>
 &#8594; <code>System Settings</code> &#8594; <code>Removable Media</code> helps.</p>
 <p>The following workaround can be used.</p>
-<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo mkdir /mnt/cdrom">sudo<span class="w"> </span>mkdir<span class="w"> </span>/mnt/cdrom</span> <span tabindex="0" class="code-select code-highlighted" data-code="sudo mount -o ro /dev/cdrom /mnt/cdrom/">sudo<span class="w"> </span>mount<span class="w"> </span>-o<span class="w"> </span>ro<span class="w"> </span>/dev/cdrom<span class="w"> </span>/mnt/cdrom/</span></p>
+<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo mkdir /mnt/cdrom">sudo<span class="w"> </span>mkdir<span class="w"> </span>/mnt/cdrom</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="sudo mount -o ro /dev/cdrom /mnt/cdrom/">sudo<span class="w"> </span>mount<span class="w"> </span>-o<span class="w"> </span>ro<span class="w"> </span>/dev/cdrom<span class="w"> </span>/mnt/cdrom/</span></p>
 <p>Using the <b>ro</b> flag will mount the CD / DVD in read-only mode.
 If a CD / DVD is not being mounted, then drop the "-o ro" parameter.</p>
 <p>Forum discussion:<br />

@@ -35,9 +35,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-whonix">
@@ -446,11 +446,15 @@ Replies[/url]"><button type="button" class="headline-anchor" aria-haspopup="dial
 <div class="info-box ">
 <p><strong>1.</strong> Install git and clone aam2mail source.</p>
 <p>aam2mail does not have any extra dependencies.</p>
-<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo apt install git">sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>git</span> <span tabindex="0" class="code-select code-highlighted" data-code="git clone https://github.com/crooks/aam2mail">git<span class="w"> </span>clone<span class="w"> </span>https://github.com/crooks/aam2mail</span> <span tabindex="0" class="code-select code-highlighted" data-code="cd aam2mail"><span class="nb">cd</span><span class="w"> </span>aam2mail</span>
+<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo apt install git">sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>git</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="git clone https://github.com/crooks/aam2mail">git<span class="w"> </span>clone<span class="w"> </span>https://github.com/crooks/aam2mail</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="cd aam2mail"><span class="nb">cd</span><span class="w"> </span>aam2mail</span>
 <span tabindex="0" class="code-select code-highlighted" data-code="sudo python setup.py install">sudo<span class="w"> </span>python<span class="w"> </span>setup.py<span class="w"> </span>install</span></p>
 <p><strong>2.</strong> Configure aam2mail settings.</p>
 <p>Utilize the hsub that was chosen.</p>
-<p><span tabindex="0" class="code-select code-highlighted" data-code="mkdir ~/aam2mail/etc">mkdir<span class="w"> </span>~/aam2mail/etc</span> <span tabindex="0" class="code-select code-highlighted" data-code="echo &#x27;panda&#x27; &gt;&gt; aam2mail/etc/subject_hsub"><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;panda&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>aam2mail/etc/subject_hsub</span> <span tabindex="0" class="code-select code-highlighted" data-code="echo &#x27;nntp.aioe.org&#x27; &gt;&gt; aam2mail/etc/servers"><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;nntp.aioe.org&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>aam2mail/etc/servers</span></p>
+<p><span tabindex="0" class="code-select code-highlighted" data-code="mkdir ~/aam2mail/etc">mkdir<span class="w"> </span>~/aam2mail/etc</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="echo &#x27;panda&#x27; &gt;&gt; aam2mail/etc/subject_hsub"><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;panda&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>aam2mail/etc/subject_hsub</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="echo &#x27;nntp.aioe.org&#x27; &gt;&gt; aam2mail/etc/servers"><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;nntp.aioe.org&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>aam2mail/etc/servers</span></p>
 <p><strong>3.</strong> Run aam2mail periodically to check for
 messages.</p>
 <p>There is an expected delay of a few hours before receiving

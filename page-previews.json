@@ -591,10 +591,6 @@
     "d": "Video Drafts for Whonix",
     "t": "Dev/videos"
   },
-  "wiki/Dev/wiki": {
-    "d": "Syntax Highlighting vs Link Suggestions, Links with Web Archive, Onions, CodeSelect, Wiki Editor Save Buttons, Floppy Disc Restore Button, Super Menu, Table of Contents Level Switcher, Back to the Top Button, Full Screen Button, Expand Button, Mini Navigation, External Redirects Documentation, MultiWiki, mass search and replace - ReplaceText, and more.",
-    "t": "Dev/wiki"
-  },
   "wiki/Dev/wikitest": {
     "d": "test",
     "t": "Dev/wikitest"

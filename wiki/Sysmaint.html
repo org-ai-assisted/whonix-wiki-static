@@ -37,9 +37,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-whonix">
@@ -91,9 +91,9 @@ administrative commands there.</li>
 <li><u>Unrestricted Admin Mode:</u> The opposite of
 <code>user-sysmaint-split</code> is
 <img src="../media/Kicksecure-wiki-link-icon.png.avif?h=bfb13876" width="50" height="50" alt="Kicksecure wiki" class="link-icon" loading="lazy" decoding="async" />
-<a target="_blank" href="https://www.kicksecure.com/wiki/unrestricted_admin_mode" class="external template-extlink" rel="noreferrer noopener">Unrestricted Admin Mode</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of www.kicksecure.com/wiki/unrestricted_admin_mode on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://www.kicksecure.com/wiki/unrestricted_admin_mode" aria-label="Archived version of www.kicksecure.com/wiki/unrestricted_admin_mode on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup> <a aria-label="Onion service: w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion wiki unrestricted admin mode" class="onion-link" target="_blank" rel="noreferrer noopener" href="http://w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion/wiki/unrestricted_admin_mode" ><img class="link-icon" src="../brand-onion.webp" width="16" height="16" alt="Onion service" loading="lazy" decoding="async" /></a>, which users can opt in to enable. This is generally
-<u>not</u> recommended, because it removes the security benefits of
-<code>user-sysmaint-split</code>.</li>
+<a target="_blank" href="https://www.kicksecure.com/wiki/unrestricted_admin_mode" class="external template-extlink" rel="noreferrer noopener">Unrestricted Admin Mode</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of www.kicksecure.com/wiki/unrestricted_admin_mode on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://www.kicksecure.com/wiki/unrestricted_admin_mode" aria-label="Archived version of www.kicksecure.com/wiki/unrestricted_admin_mode on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup> <a aria-label="Onion service: w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion wiki unrestricted admin mode" class="onion-link" target="_blank" rel="noreferrer noopener" href="http://w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion/wiki/unrestricted_admin_mode" ><img class="link-icon" src="../brand-onion.webp" width="16" height="16" alt="Onion service" loading="lazy" decoding="async" /></a>, which users can opt in to enable.
+This is generally <u>not</u> recommended, because it removes the
+security benefits of <code>user-sysmaint-split</code>.</li>
 <li><u>Older versions:</u> For older versions, refer to <a href="./Sysmaint.html#Version_Overview">Version Overview</a>
 for upgrade information.</li>
 </ul>
@@ -123,54 +123,58 @@ in Qubes VM Manager (QVMM)</em></p>
 <tbody>
 <tr class="odd">
 <th scope="row"><p><code>user-sysmaint-split</code></p></th>
-<td class="cell-green"><p>Yes, default in new
-images.</p></td>
-<td class="cell-green"><p>Yes, default in new
-images.</p></td>
-<td><p>No, not
-default.</p></td>
-<td><p>No, not
-default.</p></td>
+<td class="cell-green"><p>Yes,
+default in new images.</p></td>
+<td class="cell-green"><p>Yes,
+default in new images.</p></td>
+<td><p>No,
+not default.</p></td>
+<td><p>No,
+not default.</p></td>
 </tr>
 <tr class="even">
 <th scope="row"><p>Old Versions</p></th>
-<td><p>No, not
-auto-installed (to avoid breaking workflows).</p></td>
-<td><p>No, not
-auto-installed (to avoid breaking workflows).</p></td>
-<td><p>No, not applicable
-(remains <code>sudo</code> passwordless by default).</p></td>
-<td><p>No, not applicable
-(remains <code>sudo</code> passwordless by default).</p></td>
+<td><p>No,
+not auto-installed (to avoid breaking workflows).</p></td>
+<td><p>No,
+not auto-installed (to avoid breaking workflows).</p></td>
+<td><p>No,
+not applicable (remains <code>sudo</code> passwordless by
+default).</p></td>
+<td><p>No,
+not applicable (remains <code>sudo</code> passwordless by
+default).</p></td>
 </tr>
 <tr class="odd">
 <th scope="row"><p>New Images</p></th>
-<td class="cell-green"><p>Yes, includes
-<code>user-sysmaint-split</code> by default.</p></td>
-<td class="cell-green"><p>Yes, includes
-<code>user-sysmaint-split</code> by default.</p></td>
-<td><p>No, does not
-include <code>user-sysmaint-split</code>.</p></td>
-<td><p>No, does not
-include <code>user-sysmaint-split</code>.</p></td>
+<td class="cell-green"><p>Yes,
+includes <code>user-sysmaint-split</code> by default.</p></td>
+<td class="cell-green"><p>Yes,
+includes <code>user-sysmaint-split</code> by default.</p></td>
+<td><p>No,
+does not include <code>user-sysmaint-split</code>.</p></td>
+<td><p>No,
+does not include <code>user-sysmaint-split</code>.</p></td>
 </tr>
 <tr class="even">
 <th scope="row"><p>17 to 18 <a href="./Release_Upgrade.html">Release Upgrade</a></p></th>
-<td><p>No, does not
-auto-install <code>user-sysmaint-split</code>.</p></td>
-<td><p>No, does not
-auto-install <code>user-sysmaint-split</code>.</p></td>
-<td><p>No, does not
-include <code>user-sysmaint-split</code>.</p></td>
-<td><p>No, does not
-include <code>user-sysmaint-split</code>.</p></td>
+<td><p>No,
+does not auto-install <code>user-sysmaint-split</code>.</p></td>
+<td><p>No,
+does not auto-install <code>user-sysmaint-split</code>.</p></td>
+<td><p>No,
+does not include <code>user-sysmaint-split</code>.</p></td>
+<td><p>No,
+does not include <code>user-sysmaint-split</code>.</p></td>
 </tr>
 <tr class="odd">
 <th scope="row"><p>Opt-Out</p></th>
-<td class="cell-green"><p>Yes, via
+<td class="cell-green"><p>Yes,
+via
 <img src="../media/Kicksecure-wiki-link-icon.png.avif?h=bfb13876" width="50" height="50" alt="Kicksecure wiki" class="link-icon" loading="lazy" decoding="async" />
 <a target="_blank" href="https://www.kicksecure.com/wiki/unrestricted_admin_mode" class="external template-extlink" rel="noreferrer noopener">Unrestricted Admin Mode</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of www.kicksecure.com/wiki/unrestricted_admin_mode on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://www.kicksecure.com/wiki/unrestricted_admin_mode" aria-label="Archived version of www.kicksecure.com/wiki/unrestricted_admin_mode on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup> <a aria-label="Onion service: w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion wiki unrestricted admin mode" class="onion-link" target="_blank" rel="noreferrer noopener" href="http://w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion/wiki/unrestricted_admin_mode" ><img class="link-icon" src="../brand-onion.webp" width="16" height="16" alt="Onion service" loading="lazy" decoding="async" /></a>.</p></td>
-<td class="cell-green"><p>Yes, via
+<td class="cell-green"><p>Yes,
+via
 <img src="../media/Kicksecure-wiki-link-icon.png.avif?h=bfb13876" width="50" height="50" alt="Kicksecure wiki" class="link-icon" loading="lazy" decoding="async" />
 <a target="_blank" href="https://www.kicksecure.com/wiki/unrestricted_admin_mode" class="external template-extlink" rel="noreferrer noopener">Unrestricted Admin Mode</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of www.kicksecure.com/wiki/unrestricted_admin_mode on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://www.kicksecure.com/wiki/unrestricted_admin_mode" aria-label="Archived version of www.kicksecure.com/wiki/unrestricted_admin_mode on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup> <a aria-label="Onion service: w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion wiki unrestricted admin mode" class="onion-link" target="_blank" rel="noreferrer noopener" href="http://w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion/wiki/unrestricted_admin_mode" ><img class="link-icon" src="../brand-onion.webp" width="16" height="16" alt="Onion service" loading="lazy" decoding="async" /></a>.</p></td>
 <td class="cell-green"><p>Yes</p></td>
@@ -178,10 +182,10 @@ include <code>user-sysmaint-split</code>.</p></td>
 </tr>
 <tr class="even">
 <th scope="row"><p>Opt-In</p></th>
-<td class="cell-green"><p>Yes, can be
-installed anytime.</p></td>
-<td class="cell-green"><p>Yes, can be
-installed anytime.</p></td>
+<td class="cell-green"><p>Yes,
+can be installed anytime.</p></td>
+<td class="cell-green"><p>Yes,
+can be installed anytime.</p></td>
 <td class="cell-green"><p>Yes</p></td>
 <td class="cell-green"><p>Yes</p></td>
 </tr>

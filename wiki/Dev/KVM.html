@@ -37,9 +37,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-whonix">
@@ -662,10 +662,13 @@ user <code>libvirt</code> and group <code>kvm</code>.</p>
 (unprivileged mode)](https://www.whonix.org/wiki/Dev/KVM#Port_to_QEMU_Session_%28unprivileged_mode%29)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Dev/KVM#Port_to_QEMU_Session_%28unprivileged_mode%29]Port to QEMU Session
 (unprivileged mode)[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the Port to QEMU Session (unprivileged mode) section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Dev/KVM#Port_to_QEMU_Session_(unprivileged_mode)">https://www.whonix.org/wiki/Dev/KVM#Port_to_QEMU_Session_(unprivileged_mode)</span></span></span></span></span></h3>
 <h4 class="hvis3" id="KickSecure">KickSecure<span class="heading-actions"><span class="mw-editsection"><a aria-label="Edit the KickSecure section on the wiki source: github.com org-ai-assisted whonix-wiki-backup blob master Dev%2FKVM.mw section L678" href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Dev%252FKVM.mw#L678" target="_blank" rel="noopener noreferrer nofollow"  title="Edit the KickSecure section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="KickSecure" data-sh-direct="https://www.whonix.org/wiki/Dev/KVM#KickSecure" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FDev%2FKVM%23KickSecure" data-sh-t="KickSecure" data-sh-aria="KickSecure" data-sh-wiki="[[Dev/KVM#KickSecure|KickSecure]]" data-sh-md="[KickSecure](https://www.whonix.org/wiki/Dev/KVM#KickSecure)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Dev/KVM#KickSecure]KickSecure[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the KickSecure section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Dev/KVM#KickSecure">https://www.whonix.org/wiki/Dev/KVM#KickSecure</span></span></span></span></span></h4>
-<p>1. Use tar to decompress the archive: </p><pre tabindex="0"><code>tar -xvf Kicksecure*.libvirt.xz</code></pre>
+<p>1. Use tar to decompress the archive:
+</p><pre tabindex="0"><code>tar -xvf Kicksecure*.libvirt.xz</code></pre>
 <p>2. Create connection (only necessary on first install
-</p><pre tabindex="0"><code>virt-manager -c qemu:///session</code></pre><p> and import Kicksecure: </p><pre tabindex="0"><code>virsh -c qemu:///session define Kicksecure*.xml</code></pre>
-<p>3. Moving the Kicksecure &#8482; Image File </p><pre tabindex="0"><code>mv Kicksecure*.qcow2 ~/.local/share/libvirt/images/Kicksecure.qcow2</code></pre>
+</p><pre tabindex="0"><code>virt-manager -c qemu:///session</code></pre><p> and import Kicksecure:
+</p><pre tabindex="0"><code>virsh -c qemu:///session define Kicksecure*.xml</code></pre>
+<p>3. Moving the Kicksecure &#8482; Image File
+</p><pre tabindex="0"><code>mv Kicksecure*.qcow2 ~/.local/share/libvirt/images/Kicksecure.qcow2</code></pre>
 <p>XML changes:</p>
 <ul>
 <li>Change path in KS xml to redirect to to storage pool at:
@@ -1341,8 +1344,8 @@ settings for shared folders by default to whonix_gateway.xml and
 whonix_workstation.xml?</p>
 <p>Patrick comments: I could then, if kvm is detected (easy using
 virt-what), automatically mount the shared folder in Whonix VMs. Could
-be implemented into the https://github.com/{{project_name_short}}/shared-folder-help shared-folder-help
-package.</p>
+be implemented into the https://github.com/{{project_name_short}}/shared-folder-help
+shared-folder-help package.</p>
 <p>Patrick asks: If we decide to do so, what would be good default paths
 for the host shared folder? /mnt/shared_gw and /mnt/shared_ws?</p>
 <p>Patrick said: HulaHoop reported, that "virsh define" will fail if the
@@ -1690,7 +1693,8 @@ popup menu in the taskbar. The devices show up with the name
 "virt-manager: record" and can be set to mute as with any other device
 on the host.</p>
 <p><a href="https://libvirt.org/formatdomain.html#graphical-framebuffers">https://libvirt.org/formatdomain.html#graphical-framebuffers<span class="sr-only">: libvirt.org formatdomain graphical-framebuffers</span></a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of libvirt.org/formatdomain.html#graphical-framebuffers on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://libvirt.org/formatdomain.html#graphical-framebuffers" aria-label="Archived version of libvirt.org/formatdomain.html#graphical-framebuffers on web.archive.org"><img src="../../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup></p>
-<p>Other spice channel functionality provided: </p><pre tabindex="0"><code>Valid channel names include main, display, inputs, cursor, playback, record (all since 0.8.6); smartcard (since 0.8.8); and usbredir (since 0.9.12). </code></pre>
+<p>Other spice channel functionality provided:
+</p><pre tabindex="0"><code>Valid channel names include main, display, inputs, cursor, playback, record (all since 0.8.6); smartcard (since 0.8.8); and usbredir (since 0.9.12). </code></pre>
 <p>Mailinglist reply: <a href="https://listman.redhat.com/archives/virt-tools-list/2014-August/msg00002.html">https://listman.redhat.com/archives/virt-tools-list/2014-August/msg00002.html<span class="sr-only">: listman.redhat.com archives virt-tools-list 2014-August msg00002</span></a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of listman.redhat.com/archives/virt-tools-list/2014-August/msg00002.html on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://listman.redhat.com/archives/virt-tools-list/2014-August/msg00002.html" aria-label="Archived version of listman.redhat.com/archives/virt-tools-list/2014-August/msg00002.html on web.archive.org"><img src="../../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup>
 Currently not supported through libvirt but planned. Not a problem, we
 can just document how to disable its easy and gui based. For those
@@ -1719,7 +1723,9 @@ it too given that the hypervisor is not broken.</p>
 <p>Replies from the QEMU devs. They confirm my conclusion that no risk
 posed to host. Also virtual soundcards optionally have half-duplex modes
 that make audio input impossible.</p>
-<p>https://lists.nongnu.org/archive/html/qemu-devel/2016-11/msg04754.html2 Replies: https://lists.nongnu.org/archive/html/qemu-devel/2016-11/msg04899.html2 https://lists.nongnu.org/archive/html/qemu-devel/2016-11/msg04906.html2
+<p>https://lists.nongnu.org/archive/html/qemu-devel/2016-11/msg04754.html2 Replies:
+https://lists.nongnu.org/archive/html/qemu-devel/2016-11/msg04899.html2
+https://lists.nongnu.org/archive/html/qemu-devel/2016-11/msg04906.html2
 https://lists.nongnu.org/archive/html/qemu-devel/2016-11/msg04904.html2</p>
 <h3 class="hvis2" id="libguestfs_import/export_feature_request"><span id="libguestfs_import.2Fexport_feature_request"></span>libguestfs
 import/export feature request<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Dev%252FKVM.mw#L1852" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the libguestfs import/export feature request section on the wiki source" title="Edit the libguestfs import/export feature request section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="libguestfs_import/export_feature_request" data-sh-direct="https://www.whonix.org/wiki/Dev/KVM#libguestfs_import/export_feature_request" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FDev%2FKVM%23libguestfs_import%2Fexport_feature_request" data-sh-t="libguestfs%0Aimport%2Fexport%20feature%20request" data-sh-aria="libguestfs import/export feature request" data-sh-wiki="[[Dev/KVM#libguestfs_import/export_feature_request|libguestfs
@@ -1767,7 +1773,8 @@ paste virt-v2v in meanwhile?]]" data-sh-md="[Can we copy and
 paste virt-v2v in meanwhile?](https://www.whonix.org/wiki/Dev/KVM#Can_we_copy_and_paste_virt-v2v_in_meanwhile?)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Dev/KVM#Can_we_copy_and_paste_virt-v2v_in_meanwhile?]Can we copy and
 paste virt-v2v in meanwhile?[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the Can we copy and paste virt-v2v in meanwhile? section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Dev/KVM#Can_we_copy_and_paste_virt-v2v_in_meanwhile?">https://www.whonix.org/wiki/Dev/KVM#Can_we_copy_and_paste_virt-v2v_in_meanwhile?</span></span></span></span></span></h4>
 <p>Since virt2v2 is not yet in Debian, maybe it is a single script that
-can replace the [https://github.com/{{project_name_short}}/derivative-maker/blob/master/libvirt/whonix_libvirt_import whonix_libvirt_import] script?</p>
+can replace the [https://github.com/{{project_name_short}}/derivative-maker/blob/master/libvirt/whonix_libvirt_import
+whonix_libvirt_import] script?</p>
 <p>HulaHoop: It is my opinion that we shelve the automated script idea
 completely and use virt-v2v when its possible/available. If virt-v2v
 does not work out, we should instead do the following: 1) ship multiple
@@ -1828,9 +1835,10 @@ creation of VM description files?[/url]"><button type="button" class="headline-a
 copy/paste some commands end up with the correct VM configuration.</p>
 <p>Once the necessary commands are documented, Patrick will be happy to
 automate the steps with a script.</p>
-<p>HulaHoop created [https://github.com/{{project_name_short}}/derivative-maker/tree/master/libvirt xml files], because kvm xml
-files can not be created using libvirt as VirtualBox VM setting files
-can be created using vboxmanage. This is not a problem.</p>
+<p>HulaHoop created [https://github.com/{{project_name_short}}/derivative-maker/tree/master/libvirt xml files],
+because kvm xml files can not be created using libvirt as VirtualBox VM
+setting files can be created using vboxmanage. This is not a
+problem.</p>
 <h3 class="hvis2" id="How_to_add_a_random_time_offset?"><span id="How_to_add_a_random_time_offset.3F"></span>How to add a random time
 offset?<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Dev%252FKVM.mw#L1932" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the How to add a random time offset? section on the wiki source" title="Edit the How to add a random time offset? section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="How_to_add_a_random_time_offset?" data-sh-direct="https://www.whonix.org/wiki/Dev/KVM#How_to_add_a_random_time_offset?" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FDev%2FKVM%23How_to_add_a_random_time_offset%3F" data-sh-t="How%20to%20add%20a%20random%20time%0Aoffset%3F" data-sh-aria="How to add a random time offset?" data-sh-wiki="[[Dev/KVM#How_to_add_a_random_time_offset?|How to add a random time
 offset?]]" data-sh-md="[How to add a random time
@@ -1978,8 +1986,8 @@ instructions<span class="heading-actions"><span class="mw-editsection"><a href="
 instructions]]" data-sh-md="[Fix subnet range in KVM
 instructions](https://www.whonix.org/wiki/Dev/KVM#Fix_subnet_range_in_KVM_instructions)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Dev/KVM#Fix_subnet_range_in_KVM_instructions]Fix subnet range in KVM
 instructions[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the Fix subnet range in KVM instructions section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Dev/KVM#Fix_subnet_range_in_KVM_instructions">https://www.whonix.org/wiki/Dev/KVM#Fix_subnet_range_in_KVM_instructions</span></span></span></span></span></h3>
-<p>As found out by zweeble in https://www.whonix.org/old-forum/index.php/topic,328.0.html, subnet range must be
-adjusted to make KVM work.</p>
+<p>As found out by zweeble in https://www.whonix.org/old-forum/index.php/topic,328.0.html,
+subnet range must be adjusted to make KVM work.</p>
 <p>HulaHoop: I think until we can be sure that this is a problem it
 shouldn't be considered a blocker</p>
 <h3 class="hvis2" id="Readme_Commands_and_Warnings">Readme Commands and Warnings<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Dev%252FKVM.mw#L2067" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the Readme Commands and Warnings section on the wiki source" title="Edit the Readme Commands and Warnings section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="Readme_Commands_and_Warnings" data-sh-direct="https://www.whonix.org/wiki/Dev/KVM#Readme_Commands_and_Warnings" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FDev%2FKVM%23Readme_Commands_and_Warnings" data-sh-t="Readme%20Commands%20and%20Warnings" data-sh-aria="Readme Commands and Warnings" data-sh-wiki="[[Dev/KVM#Readme_Commands_and_Warnings|Readme Commands and Warnings]]" data-sh-md="[Readme Commands and Warnings](https://www.whonix.org/wiki/Dev/KVM#Readme_Commands_and_Warnings)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Dev/KVM#Readme_Commands_and_Warnings]Readme Commands and Warnings[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the Readme Commands and Warnings section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Dev/KVM#Readme_Commands_and_Warnings">https://www.whonix.org/wiki/Dev/KVM#Readme_Commands_and_Warnings</span></span></span></span></span></h3>
@@ -1993,10 +2001,11 @@ Internal network 'Whonix' defined from network xml file residing in the followin
 </code></pre>
 <h3 class="hvis2" id="Leak">Leak<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Dev%252FKVM.mw#L2077" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the Leak section on the wiki source" title="Edit the Leak section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="Leak" data-sh-direct="https://www.whonix.org/wiki/Dev/KVM#Leak" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FDev%2FKVM%23Leak" data-sh-t="Leak" data-sh-aria="Leak" data-sh-wiki="[[Dev/KVM#Leak|Leak]]" data-sh-md="[Leak](https://www.whonix.org/wiki/Dev/KVM#Leak)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Dev/KVM#Leak]Leak[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the Leak section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Dev/KVM#Leak">https://www.whonix.org/wiki/Dev/KVM#Leak</span></span></span></span></span></h3>
 <ul>
-<li>[https://www.whonix.org/old-forum/index.php/topic,243.msg1636.html New FIN ACK / RST ACK Leak Test]</li>
+<li>[https://www.whonix.org/old-forum/index.php/topic,243.msg1636.html New FIN ACK / RST ACK Leak
+Test]</li>
 <li>[https://www.whonix.org/old-forum/index.php/topic,243.msg1636.html#msg1636 Reported by HulaHoop]</li>
-<li>Was a [https://www.whonix.org/old-forum/index.php/topic,331.msg2269.html#msg2269 false positive] due to a bug in leak
-testing instructions (now fixed).</li>
+<li>Was a [https://www.whonix.org/old-forum/index.php/topic,331.msg2269.html#msg2269 false positive] due to
+a bug in leak testing instructions (now fixed).</li>
 </ul>
 <h3 class="hvis2" id="Instructions_include_how_to_set_clock_to_UTC?"><span id="Instructions_include_how_to_set_clock_to_UTC.3F"></span>Instructions
 include how to set clock to UTC?<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Dev%252FKVM.mw#L2082" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the Instructions include how to set clock to UTC? section on the wiki source" title="Edit the Instructions include how to set clock to UTC? section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="Instructions_include_how_to_set_clock_to_UTC?" data-sh-direct="https://www.whonix.org/wiki/Dev/KVM#Instructions_include_how_to_set_clock_to_UTC?" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FDev%2FKVM%23Instructions_include_how_to_set_clock_to_UTC%3F" data-sh-t="Instructions%0Ainclude%20how%20to%20set%20clock%20to%20UTC%3F" data-sh-aria="Instructions include how to set clock to UTC?" data-sh-wiki="[[Dev/KVM#Instructions_include_how_to_set_clock_to_UTC?|Instructions
@@ -2245,7 +2254,8 @@ devices.</em></p>
 <p>See: https://www.whonix.org/old-forum/index.php/topic,690.msg6076.html#msg6076</p>
 </section><section class="cv-section"><h2 class="hvis1" id="Archived_Discussions">Archived Discussions<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Dev%252FKVM.mw#L2352" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the Archived Discussions section on the wiki source" title="Edit the Archived Discussions section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="Archived_Discussions" data-sh-direct="https://www.whonix.org/wiki/Dev/KVM#Archived_Discussions" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FDev%2FKVM%23Archived_Discussions" data-sh-t="Archived%20Discussions" data-sh-aria="Archived Discussions" data-sh-wiki="[[Dev/KVM#Archived_Discussions|Archived Discussions]]" data-sh-md="[Archived Discussions](https://www.whonix.org/wiki/Dev/KVM#Archived_Discussions)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Dev/KVM#Archived_Discussions]Archived Discussions[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the Archived Discussions section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Dev/KVM#Archived_Discussions">https://www.whonix.org/wiki/Dev/KVM#Archived_Discussions</span></span></span></span></span></h2>
 <ul>
-<li>[https://www.whonix.org/old-forum/index.php/topic,202.0/topicseen.html qcow2 with metadata preallocation file sizes]</li>
+<li>[https://www.whonix.org/old-forum/index.php/topic,202.0/topicseen.html qcow2 with metadata preallocation
+file sizes]</li>
 </ul>
 </section><section class="cv-section"><h2 class="hvis1" id="Archived_IRC_Logs">Archived IRC Logs<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/whonix-wiki-backup/blob/master/Dev%252FKVM.mw#L2355" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the Archived IRC Logs section on the wiki source" title="Edit the Archived IRC Logs section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="Archived_IRC_Logs" data-sh-direct="https://www.whonix.org/wiki/Dev/KVM#Archived_IRC_Logs" data-sh-u="https%3A%2F%2Fwww.whonix.org%2Fwiki%2FDev%2FKVM%23Archived_IRC_Logs" data-sh-t="Archived%20IRC%20Logs" data-sh-aria="Archived IRC Logs" data-sh-wiki="[[Dev/KVM#Archived_IRC_Logs|Archived IRC Logs]]" data-sh-md="[Archived IRC Logs](https://www.whonix.org/wiki/Dev/KVM#Archived_IRC_Logs)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Dev/KVM#Archived_IRC_Logs]Archived IRC Logs[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the Archived IRC Logs section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Dev/KVM#Archived_IRC_Logs">https://www.whonix.org/wiki/Dev/KVM#Archived_IRC_Logs</span></span></span></span></span></h2>
 <pre tabindex="0"><code>* Now talking on #kvm

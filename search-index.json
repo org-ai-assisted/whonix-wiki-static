@@ -892,11 +892,6 @@
     "u": "wiki/Dev/wallpaper"
   },
   {
-    "d": "Syntax Highlighting vs Link Suggestions, Links with Web Archive, Onions, CodeSelect, Wiki Editor Save Buttons, Floppy Disc Restore Button, Super Menu, Table of Contents Level Switcher, Back to the Top Button, Full Screen Button, Expand Button, Mini Navigation, External Redirects Documentation, MultiWiki, mass search and replace - ReplaceText, and more.",
-    "t": "Dev/wiki",
-    "u": "wiki/Dev/wiki"
-  },
-  {
     "d": "test",
     "t": "Dev/wikitest",
     "u": "wiki/Dev/wikitest"
@@ -1563,16 +1558,6 @@
   },
   {
     "n": 1,
-    "t": "File:BackToTheTopButton1.png",
-    "u": "wiki/File:BackToTheTopButton1.png"
-  },
-  {
-    "n": 1,
-    "t": "File:BackToTheTopButton2.png",
-    "u": "wiki/File:BackToTheTopButton2.png"
-  },
-  {
-    "n": 1,
     "t": "File:Bank-Wire-Transfer-150x150.jpg",
     "u": "wiki/File:Bank-Wire-Transfer-150x150.jpg"
   },
@@ -2185,16 +2170,6 @@
     "n": 1,
     "t": "File:Freenet.png",
     "u": "wiki/File:Freenet.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Fullscreenbutton.png",
-    "u": "wiki/File:Fullscreenbutton.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Fullscreenbutton2.png",
-    "u": "wiki/File:Fullscreenbutton2.png"
   },
   {
     "n": 1,
@@ -2998,21 +2973,6 @@
   },
   {
     "n": 1,
-    "t": "File:Pensymbole.png",
-    "u": "wiki/File:Pensymbole.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Pensymbole2.png",
-    "u": "wiki/File:Pensymbole2.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Pensymbole3.png",
-    "u": "wiki/File:Pensymbole3.png"
-  },
-  {
-    "n": 1,
     "t": "File:Piraspberryicon.png",
     "u": "wiki/File:Piraspberryicon.png"
   },
@@ -3313,21 +3273,6 @@
   },
   {
     "n": 1,
-    "t": "File:Savebutton.png",
-    "u": "wiki/File:Savebutton.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Savebutton2.png",
-    "u": "wiki/File:Savebutton2.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Savecontinuebutton.png",
-    "u": "wiki/File:Savecontinuebutton.png"
-  },
-  {
-    "n": 1,
     "t": "File:Screen3.png",
     "u": "wiki/File:Screen3.png"
   },
@@ -3483,11 +3428,6 @@
   },
   {
     "n": 1,
-    "t": "File:Specialpages.png",
-    "u": "wiki/File:Specialpages.png"
-  },
-  {
-    "n": 1,
     "t": "File:Speculativetor.jpg",
     "u": "wiki/File:Speculativetor.jpg"
   },
@@ -3568,26 +3508,6 @@
   },
   {
     "n": 1,
-    "t": "File:Submitechangesbutton.png",
-    "u": "wiki/File:Submitechangesbutton.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Supermenu.png",
-    "u": "wiki/File:Supermenu.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Supermenu3.png",
-    "u": "wiki/File:Supermenu3.png"
-  },
-  {
-    "n": 1,
-    "t": "File:Supermenuloggedin.png",
-    "u": "wiki/File:Supermenuloggedin.png"
-  },
-  {
-    "n": 1,
     "t": "File:Swap File Creator 1.png",
     "u": "wiki/File:Swap_File_Creator_1.png"
   },
@@ -3645,16 +3565,6 @@
     "n": 1,
     "t": "File:TBfingerprint2.png",
     "u": "wiki/File:TBfingerprint2.png"
-  },
-  {
-    "n": 1,
-    "t": "File:TOCswitcher1.png",
-    "u": "wiki/File:TOCswitcher1.png"
-  },
-  {
-    "n": 1,
-    "t": "File:TOCswitcher2.png",
-    "u": "wiki/File:TOCswitcher2.png"
   },
   {
     "n": 1,

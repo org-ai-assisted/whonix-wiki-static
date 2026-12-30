@@ -35,9 +35,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-whonix">
@@ -257,10 +257,11 @@ who manually configured TorBOX or used build from source are not
 affected.</p>
 <p>On your Tor-Gateway. 1. If you were using onion services, backup your
 keys (/var/lib/tor/hidden_service/). 2. Execute the following:</p>
-<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo -i">sudo<span class="w"> </span>-i</span> <span tabindex="0" class="code-select code-highlighted" data-code="service tor stop">service<span class="w"> </span>tor<span class="w"> </span>stop</span> <span tabindex="0" class="code-select code-highlighted" data-code="rm -r /var/lib/tor/*">rm<span class="w"> </span>-r<span class="w"> </span>/var/lib/tor/*</span>
-<span tabindex="0" class="code-select code-highlighted" data-code="service tor start">service<span class="w"> </span>tor<span class="w"> </span>start</span> <span tabindex="0" class="code-select code-highlighted" data-code="exit"><span class="nb">exit</span></span> This will delete the content of
-the Tor data directory /var/lib/tor. Technical background: the Tor
-consensus and your <img class="link-icon" src="../brand-tor.webp" width="100" height="100" alt="" aria-hidden="true" loading="lazy" decoding="async" /> <a href="https://support.torproject.org/#about_entry-guards">entry
+<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo -i">sudo<span class="w"> </span>-i</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="service tor stop">service<span class="w"> </span>tor<span class="w"> </span>stop</span> <span tabindex="0" class="code-select code-highlighted" data-code="rm -r /var/lib/tor/*">rm<span class="w"> </span>-r<span class="w"> </span>/var/lib/tor/*</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="service tor start">service<span class="w"> </span>tor<span class="w"> </span>start</span> <span tabindex="0" class="code-select code-highlighted" data-code="exit"><span class="nb">exit</span></span>
+This will delete the content of the Tor data directory /var/lib/tor.
+Technical background: the Tor consensus and your <img class="link-icon" src="../brand-tor.webp" width="100" height="100" alt="" aria-hidden="true" loading="lazy" decoding="async" /> <a href="https://support.torproject.org/#about_entry-guards">entry
 guards</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of support.torproject.org/#about_entry-guards on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://support.torproject.org/#about_entry-guards" aria-label="Archived version of support.torproject.org/#about_entry-guards on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup> are stored there. These should not be shared along all TorBOX
 users.</p>
 <p><strong>2012-03-25</strong></p>
@@ -288,8 +289,8 @@ Resolved in TorBOX 0.1.3 and above. Only important prior TorBOX 0.1.3.
 It would be prudent if all TorBOX users would use the same time zone, as
 some applications do leak it, this hasn't been advised earlier. Do this
 on your Tor-Workstation and on your Tor-Gateway. Type in console</p>
-<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo dpkg-reconfigure tzdata">sudo<span class="w"> </span>dpkg-reconfigure<span class="w"> </span>tzdata</span> then choose etc (at the bottom) and then choose
-UTC.</p>
+<p><span tabindex="0" class="code-select code-highlighted" data-code="sudo dpkg-reconfigure tzdata">sudo<span class="w"> </span>dpkg-reconfigure<span class="w"> </span>tzdata</span> then choose etc (at the bottom)
+and then choose UTC.</p>
 <p><sup>2</sup> new: Hosting onion services</p>
 <p><strong>2012-01-11</strong></p>
 <p><sup>1</sup> Project started. <img class="link-icon" src="../brand-tor.webp" width="100" height="100" alt="" aria-hidden="true" loading="lazy" decoding="async" /> <a href="https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TorBOX?action=history">Historical</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of gitlab.torproject.org/legacy/trac/-/wikis/doc/TorBOX?action=history on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TorBOX?action=history" aria-label="Archived version of gitlab.torproject.org/legacy/trac/-/wikis/doc/TorBOX?action=history on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup>

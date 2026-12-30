@@ -37,9 +37,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-whonix">
@@ -104,10 +104,12 @@ should appear.</li>
 <li>Check the Tor version. <span tabindex="0" class="code-select code-highlighted" data-code="anon-info">anon-info</span></li>
 <li>Check Tor config. <span tabindex="0" class="code-select code-highlighted" data-code="anon-verify">anon-verify</span></li>
 <li>Check Tor warnings. <a href="./Tor.html#Non-Issues">Some
-messages can be safely ignored</a>. <span tabindex="0" class="code-select code-highlighted" data-code="grep -i warn /var/run/tor/log">grep<span class="w"> </span>-i<span class="w"> </span>warn<span class="w"> </span>/var/run/tor/log</span></li>
+messages can be safely ignored</a>.
+<span tabindex="0" class="code-select code-highlighted" data-code="grep -i warn /var/run/tor/log">grep<span class="w"> </span>-i<span class="w"> </span>warn<span class="w"> </span>/var/run/tor/log</span></li>
 <li>Check Tor errors. <span tabindex="0" class="code-select code-highlighted" data-code="grep -i error /var/run/tor/log">grep<span class="w"> </span>-i<span class="w"> </span>error<span class="w"> </span>/var/run/tor/log</span></li>
 <li>Check for clock skew. <span tabindex="0" class="code-select code-highlighted" data-code="grep -i clock /var/run/tor/log">grep<span class="w"> </span>-i<span class="w"> </span>clock<span class="w"> </span>/var/run/tor/log</span></li>
-<li>Test if nyx is fully functional. <span tabindex="0" class="code-select code-highlighted" data-code="nyx">nyx</span></li>
+<li>Test if nyx is fully functional.
+<span tabindex="0" class="code-select code-highlighted" data-code="nyx">nyx</span></li>
 <li>Test <a href="./Bridges.html#How_to_Use_Bridges_in_Whonix">obfsproxy bridge</a> connectivity is functional.</li>
 </ol>
 </div>
@@ -130,7 +132,8 @@ onion service</a><sup class="ext-link-to-archive has-sibling" title="Link to arc
 <li>Test Tor Browser's New Identity Feature.</li>
 <li><em><span>dig
 google.com</span></em> must only return a single IP; compare that with
-the output on Whonix-Gateway or Host. <span tabindex="0" class="code-select code-highlighted" data-code="dig google.com">dig<span class="w"> </span>google.com</span></li>
+the output on Whonix-Gateway or Host.
+<span tabindex="0" class="code-select code-highlighted" data-code="dig google.com">dig<span class="w"> </span>google.com</span></li>
 <li>See if system gets autostarted.</li>
 <li>Setup an <a aria-label="Onion Service: Onion Services" href="./Onion_Services.html">Onion
 Service</a>.</li>
@@ -144,10 +147,12 @@ tests. <span tabindex="0" class="code-select code-highlighted" data-code="system
 <li>Test curl uwt wrapper. <span tabindex="0" class="code-select code-highlighted" data-code="curl 2gzyxa5ihm7nsggfxnu52rck2vv4rvmdlkiu3zzui5du4xyclen53wid.onion">curl<span class="w"> </span>2gzyxa5ihm7nsggfxnu52rck2vv4rvmdlkiu3zzui5du4xyclen53wid.onion</span></li>
 <li>Install lighttpd. <span tabindex="0" class="code-select code-highlighted" data-code="sudo apt install lighttpd">sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>lighttpd</span></li>
 <li>Restart lighttpd. <span tabindex="0" class="code-select code-highlighted" data-code="sudo service lighttpd restart">sudo<span class="w"> </span>service<span class="w"> </span>lighttpd<span class="w"> </span>restart</span></li>
-<li>Try to download the local index.html. <span tabindex="0" class="code-select code-highlighted" data-code="curl 127.0.0.1">curl<span class="w"> </span><span class="m">127</span>.0.0.1</span></li>
+<li>Try to download the local index.html.
+<span tabindex="0" class="code-select code-highlighted" data-code="curl 127.0.0.1">curl<span class="w"> </span><span class="m">127</span>.0.0.1</span></li>
 <li>Check. <span tabindex="0" class="code-select code-highlighted" data-code="cat index.html">cat<span class="w"> </span>index.html</span></li>
 <li>Install git. <span tabindex="0" class="code-select code-highlighted" data-code="sudo apt install git">sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>git</span></li>
-<li>Check if regular git servers are reachable. <span tabindex="0" class="code-select code-highlighted" data-code="git clone https://github.com/Whonix/derivative-maker">git<span class="w"> </span>clone<span class="w"> </span>https://github.com/Whonix/derivative-maker</span></li>
+<li>Check if regular git servers are reachable.
+<span tabindex="0" class="code-select code-highlighted" data-code="git clone https://github.com/Whonix/derivative-maker">git<span class="w"> </span>clone<span class="w"> </span>https://github.com/Whonix/derivative-maker</span></li>
 <li>Check if <a href="http://xtlfhaspqtkeeqxk6umggfbr3gyfznvf4jhrge2fujz53433i2fcs3id.onion">Tor
 Project git onion service</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of xtlfhaspqtkeeqxk6umggfbr3gyfznvf4jhrge2fujz53433i2fcs3id.onion on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/http://xtlfhaspqtkeeqxk6umggfbr3gyfznvf4jhrge2fujz53433i2fcs3id.onion" aria-label="Archived version of xtlfhaspqtkeeqxk6umggfbr3gyfznvf4jhrge2fujz53433i2fcs3id.onion on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup> is online.</li>
 <li>If yes, try to clone its onion Tor git repository.
@@ -339,16 +344,22 @@ port <code>80</code>.</span></li>
 relevant messages would probably be shown during
 <code>sudo systemctl list-units --failed</code>. Check if
 <em>/var/run/bootclockrandomization/success</em> exists.
-<span tabindex="0" class="code-select code-highlighted" data-code="ls -la /var/run/bootclockrandomization/success">ls<span class="w"> </span>-la<span class="w"> </span>/var/run/bootclockrandomization/success</span> Check the boot clock randomization log.
-<span tabindex="0" class="code-select code-highlighted" data-code="cat /var/log/bootclockrandomization.log">cat<span class="w"> </span>/var/log/bootclockrandomization.log</span> <span tabindex="0" class="code-select code-highlighted" data-code="sudo systemctl status bootclockrandomization.service">sudo<span class="w"> </span>systemctl<span class="w"> </span>status<span class="w"> </span>bootclockrandomization.service</span> <span tabindex="0" class="code-select code-highlighted" data-code="echo $?"><span class="nb">echo</span><span class="w"> </span><span class="nv">$?</span></span> Check if
-<em>/var/run/timesanitycheck/success</em> exists. <span tabindex="0" class="code-select code-highlighted" data-code="ls -la /var/run/timesanitycheck/success">ls<span class="w"> </span>-la<span class="w"> </span>/var/run/timesanitycheck/success</span>
-Inspect the time sanity check log. <span tabindex="0" class="code-select code-highlighted" data-code="cat /var/log/timesanitycheck.log">cat<span class="w"> </span>/var/log/timesanitycheck.log</span> Confirm the time
-sanity check status. <span tabindex="0" class="code-select code-highlighted" data-code="sudo systemctl status timesanitycheck.service">sudo<span class="w"> </span>systemctl<span class="w"> </span>status<span class="w"> </span>timesanitycheck.service</span> <span tabindex="0" class="code-select code-highlighted" data-code="echo $?"><span class="nb">echo</span><span class="w"> </span><span class="nv">$?</span></span></span></li>
+<span tabindex="0" class="code-select code-highlighted" data-code="ls -la /var/run/bootclockrandomization/success">ls<span class="w"> </span>-la<span class="w"> </span>/var/run/bootclockrandomization/success</span> Check the boot clock randomization
+log. <span tabindex="0" class="code-select code-highlighted" data-code="cat /var/log/bootclockrandomization.log">cat<span class="w"> </span>/var/log/bootclockrandomization.log</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="sudo systemctl status bootclockrandomization.service">sudo<span class="w"> </span>systemctl<span class="w"> </span>status<span class="w"> </span>bootclockrandomization.service</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="echo $?"><span class="nb">echo</span><span class="w"> </span><span class="nv">$?</span></span> Check if
+<em>/var/run/timesanitycheck/success</em> exists.
+<span tabindex="0" class="code-select code-highlighted" data-code="ls -la /var/run/timesanitycheck/success">ls<span class="w"> </span>-la<span class="w"> </span>/var/run/timesanitycheck/success</span> Inspect the time sanity check log.
+<span tabindex="0" class="code-select code-highlighted" data-code="cat /var/log/timesanitycheck.log">cat<span class="w"> </span>/var/log/timesanitycheck.log</span> Confirm the time sanity check
+status. <span tabindex="0" class="code-select code-highlighted" data-code="sudo systemctl status timesanitycheck.service">sudo<span class="w"> </span>systemctl<span class="w"> </span>status<span class="w"> </span>timesanitycheck.service</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="echo $?"><span class="nb">echo</span><span class="w"> </span><span class="nv">$?</span></span></span></li>
 <li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8" aria-label="Jump up to footnote 8" title="Jump up">&#8593;</a></span> <span class="reference-text">These checks are not as important because
 sdwdate-gui would likely identify any issues beforehand. Check if
-<em>/var/run/sdwdate/success</em> exists. <span tabindex="0" class="code-select code-highlighted" data-code="ls -la /var/run/sdwdate/success">ls<span class="w"> </span>-la<span class="w"> </span>/var/run/sdwdate/success</span> Check the
-sdwdate log. <span tabindex="0" class="code-select code-highlighted" data-code="cat /var/log/sdwdate.log">cat<span class="w"> </span>/var/log/sdwdate.log</span> Check the sdwdate status.
-<span tabindex="0" class="code-select code-highlighted" data-code="sudo systemctl status sdwdate.service">sudo<span class="w"> </span>systemctl<span class="w"> </span>status<span class="w"> </span>sdwdate.service</span> <span tabindex="0" class="code-select code-highlighted" data-code="echo $?"><span class="nb">echo</span><span class="w"> </span><span class="nv">$?</span></span></span></li>
+<em>/var/run/sdwdate/success</em> exists.
+<span tabindex="0" class="code-select code-highlighted" data-code="ls -la /var/run/sdwdate/success">ls<span class="w"> </span>-la<span class="w"> </span>/var/run/sdwdate/success</span> Check the sdwdate log.
+<span tabindex="0" class="code-select code-highlighted" data-code="cat /var/log/sdwdate.log">cat<span class="w"> </span>/var/log/sdwdate.log</span> Check the sdwdate status.
+<span tabindex="0" class="code-select code-highlighted" data-code="sudo systemctl status sdwdate.service">sudo<span class="w"> </span>systemctl<span class="w"> </span>status<span class="w"> </span>sdwdate.service</span>
+<span tabindex="0" class="code-select code-highlighted" data-code="echo $?"><span class="nb">echo</span><span class="w"> </span><span class="nv">$?</span></span></span></li>
 </ol>
 
 <p><span class="wiki-book-index wbi-for-footer"><a class="prev internal" href="./Disaster_Recovery.html" title="Disaster Recovery" aria-label="Previous Disaster Recovery"><i class="fa-solid fa-chevron-left fa-fw" aria-hidden="true"></i><span class="wbi-label"><span class="wbi-cap">Previous</span>

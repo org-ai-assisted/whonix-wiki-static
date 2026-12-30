@@ -4,8 +4,26 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-12-29T06:10:01-05:00</updated>
+  <updated>2026-12-30T03:13:16-05:00</updated>
   <author><name>Whonix</name></author>
+  <entry>
+    <title>Dev/ipv6</title>
+    <link href="https://www.whonix.org/wiki/Dev/ipv6"/>
+    <id>https://www.whonix.org/wiki/Dev/ipv6</id>
+    <updated>2026-12-30T03:13:16-05:00</updated>
+    <author><name>claude (dev2340 6e8713c2-f6a5-4d10-8dd8-657c872f4f9d)</name></author>
+    <summary>Show how to enable IPv6 in Qubes</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/ce38009155dcd1fb600e10ee55915b02a56e41e1"/>
+  </entry>
+  <entry>
+    <title>IPv6</title>
+    <link href="https://www.whonix.org/wiki/IPv6"/>
+    <id>https://www.whonix.org/wiki/IPv6</id>
+    <updated>2026-12-30T03:13:16-05:00</updated>
+    <author><name>claude (dev2340 6e8713c2-f6a5-4d10-8dd8-657c872f4f9d)</name></author>
+    <summary>Show how to enable IPv6 in Qubes</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/ce38009155dcd1fb600e10ee55915b02a56e41e1"/>
+  </entry>
   <entry>
     <title>Reporting Bugs</title>
     <link href="https://www.whonix.org/wiki/Reporting_Bugs"/>
@@ -433,24 +451,6 @@
     <title>Dev/Issue Tracker</title>
     <link href="https://www.whonix.org/wiki/Dev/Issue_Tracker"/>
     <id>https://www.whonix.org/wiki/Dev/Issue_Tracker</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/JonDo</title>
-    <link href="https://www.whonix.org/wiki/Dev/JonDo"/>
-    <id>https://www.whonix.org/wiki/Dev/JonDo</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/MAC</title>
-    <link href="https://www.whonix.org/wiki/Dev/MAC"/>
-    <id>https://www.whonix.org/wiki/Dev/MAC</id>
     <updated>2026-12-26T10:21:01-05:00</updated>
     <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
     <summary>Add a title to 70 book pages</summary>

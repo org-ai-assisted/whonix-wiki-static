@@ -37,9 +37,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Whonix">
-<link rel="mw-search-index" href="../search-index.min.json?h=323199dd">
-<link rel="mw-page-previews" href="../page-previews.min.json?h=0c22d996">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=f29c0b5b">
+<link rel="mw-search-index" href="../search-index.min.json?h=444a3827">
+<link rel="mw-page-previews" href="../page-previews.min.json?h=f0c386a6">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=de5d69b9">
 <link rel="preload" as="image" fetchpriority="high" href="../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-whonix">
@@ -126,9 +126,10 @@ Tor]]" data-sh-md="[Connecting to Lantern before
 Tor](https://www.whonix.org/wiki/Lantern#Connecting_to_Lantern_before_Tor)" data-sh-phpbb="[url=https://www.whonix.org/wiki/Lantern#Connecting_to_Lantern_before_Tor]Connecting to Lantern before
 Tor[/url]"><button type="button" class="headline-anchor" aria-haspopup="dialog" aria-expanded="false" aria-label="Copy or share a link to the Connecting to Lantern before Tor section"><i class="fa-solid fa-share-nodes"></i></button><span class="menu-wrapper"><button type="button" class="menu-close popover-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><span class="menu"><span class="menu-headline"><i class="fa-solid fa-share-nodes"></i> Copy or share this direct link!</span><span class="code-select" tabindex="0" data-code="https://www.whonix.org/wiki/Lantern#Connecting_to_Lantern_before_Tor">https://www.whonix.org/wiki/Lantern#Connecting_to_Lantern_before_Tor</span></span></span></span></span></h2>
 <div class="admonition admonition-warning cs-amber"><p class="admonition-title"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i><span class="admonition-label">Warning</span></p><div class="admonition-body">Testers only! <a href="./Qubes.html"><span class="nowrap">Qubes-Whonix<sup>&#8482;</sup></span></a> only!
-<sup id="cite_ref-4" class="reference"><a href="#cite_note-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup></div></div><p> It is possible to configure Tor to use Lantern as
-a proxy to establish the following tunnel: <code>User</code> &#8594;
-<code>Lantern</code> &#8594; <code>Tor</code> &#8594; <code>Internet</code></p>
+<sup id="cite_ref-4" class="reference"><a href="#cite_note-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup></div></div><p> It is possible to configure Tor
+to use Lantern as a proxy to establish the following tunnel:
+<code>User</code> &#8594; <code>Lantern</code> &#8594; <code>Tor</code> &#8594;
+<code>Internet</code></p>
 <p>Before applying the following instructions, it is recommended to
 first read:</p>
 <ul>
@@ -158,7 +159,8 @@ choice as a regular, non-root user.</p>
 <div class="info-box ">
 <p><u>If you are using a graphical environment</u>, run.
 <span tabindex="0" class="code-select code-highlighted" data-code="featherpad ~/fw-unload">featherpad<span class="w"> </span>~/fw-unload</span></p>
-<p><u>If you are using a terminal</u>, run. <span tabindex="0" class="code-select code-highlighted" data-code="nano ~/fw-unload">nano<span class="w"> </span>~/fw-unload</span></p>
+<p><u>If you are using a terminal</u>, run.
+<span tabindex="0" class="code-select code-highlighted" data-code="nano ~/fw-unload">nano<span class="w"> </span>~/fw-unload</span></p>
 </div>
 <p>Add.</p>
 <pre tabindex="0"><code>#!/bin/bash
@@ -293,7 +295,8 @@ connect to the SOCKS proxy that Lantern is providing.</p>
 <div class="intro-like">
 <p>Open the file <code>/usr/local/etc/torrc.d/50_user.conf</code> in a
 <img src="../media/Kicksecure-wiki-link-icon.png.avif?h=bfb13876" width="50" height="50" alt="Kicksecure wiki" class="link-icon" loading="lazy" decoding="async" />
-<a target="_blank" href="https://www.kicksecure.com/wiki/Software#Text_Editor" class="external template-extlink" rel="noreferrer noopener">text editor</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of www.kicksecure.com/wiki/Software#Text_Editor on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://www.kicksecure.com/wiki/Software#Text_Editor" aria-label="Archived version of www.kicksecure.com/wiki/Software#Text_Editor on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup> <a aria-label="Onion service: w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion wiki Software section Text Editor" class="onion-link" target="_blank" rel="noreferrer noopener" href="http://w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion/wiki/Software#Text_Editor" ><img class="link-icon" src="../brand-onion.webp" width="16" height="16" alt="Onion service" loading="lazy" decoding="async" /></a> of your choice with administrative rights.</p>
+<a target="_blank" href="https://www.kicksecure.com/wiki/Software#Text_Editor" class="external template-extlink" rel="noreferrer noopener">text editor</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of www.kicksecure.com/wiki/Software#Text_Editor on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://www.kicksecure.com/wiki/Software#Text_Editor" aria-label="Archived version of www.kicksecure.com/wiki/Software#Text_Editor on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup> <a aria-label="Onion service: w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion wiki Software section Text Editor" class="onion-link" target="_blank" rel="noreferrer noopener" href="http://w5j6stm77zs6652pgsij4awcjeel3eco7kvipheu6mtr623eyyehj4yd.onion/wiki/Software#Text_Editor" ><img class="link-icon" src="../brand-onion.webp" width="16" height="16" alt="Onion service" loading="lazy" decoding="async" /></a> of your choice with administrative
+rights.</p>
 </div>
 <p><i class="padded-content-icon    pci-text fa-solid cs-blue iconset-h2">1</i>
 Sysmaint notice.</p>
@@ -393,18 +396,20 @@ hiding Tor use in all cases. Therefore, a payment trail simply acts as
 another confirmation mechanism and is not necessarily 'worse' under the
 circumstances.</span></li>
 <li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4" aria-label="Jump up to footnote 4" title="Jump up">&#8593;</a></span> <span class="reference-text"><a aria-label="Non-Qubes-Whonix: Non-Qubes-Whonix (2)" href="./Non-Qubes-Whonix.html">Non-Qubes-Whonix</a> is <a href="./Unsupported.html">unsupported</a> at present.</span></li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5" aria-label="Jump up to footnote 5" title="Jump up">&#8593;</a></span> <span class="reference-text">https://github.com/getlantern/lantern/issues/4836 - Lack of a dependency
-declaration when installing Lantern on Debian (broken link).</span></li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5" aria-label="Jump up to footnote 5" title="Jump up">&#8593;</a></span> <span class="reference-text">https://github.com/getlantern/lantern/issues/4836 - Lack of a
+dependency declaration when installing Lantern on Debian (broken link).</span></li>
 <li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6" aria-label="Jump up to footnote 6" title="Jump up">&#8593;</a></span> <div class="reference-text"><ul>
 <li>Proper Debian deb package: https://github.com/getlantern/lantern/issues/4837</li>
-<li>Debian APT repository with Lantern: https://github.com/getlantern/lantern/issues/4837</li>
-<li>Add Lantern to official Debian repositories: https://github.com/getlantern/lantern/issues/4837</li>
+<li>Debian APT repository with Lantern:
+https://github.com/getlantern/lantern/issues/4837</li>
+<li>Add Lantern to official Debian repositories:
+https://github.com/getlantern/lantern/issues/4837</li>
 <li>Debian Lantern <img class="link-icon" src="../brand-debian.webp" width="100" height="100" alt="" aria-hidden="true" loading="lazy" decoding="async" /> <a href="https://wiki.debian.org/RFP">RFP (request
 for packaging)</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of wiki.debian.org/RFP on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://wiki.debian.org/RFP" aria-label="Archived version of wiki.debian.org/RFP on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup>: <img class="link-icon" src="../brand-debian.webp" width="100" height="100" alt="" aria-hidden="true" loading="lazy" decoding="async" /> <a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=828932">https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=828932<span class="sr-only">: bugs.debian.org cgi-bin bugreport.cgi</span></a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of bugs.debian.org/cgi-bin/bugreport.cgi?bug=828932 on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=828932" aria-label="Archived version of bugs.debian.org/cgi-bin/bugreport.cgi?bug=828932 on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup></li>
 </ul></div></li>
 <li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7" aria-label="Jump up to footnote 7" title="Jump up">&#8593;</a></span> <div class="reference-text"><p>SOCKS is considered to be better. According to this issue (broken
-link https://github.com/getlantern/lantern/issues/2075), Lantern already has SOCKS support. Open
-issues: https://github.com/getlantern/lantern/issues/4838</p>
+link https://github.com/getlantern/lantern/issues/2075), Lantern already has SOCKS
+support. Open issues: https://github.com/getlantern/lantern/issues/4838</p>
 <pre tabindex="0"><code>Socks5Proxy 10.137.11.1:8788
 </code></pre></div></li>
 <li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8" aria-label="Jump up to footnote 8" title="Jump up">&#8593;</a></span> <span class="reference-text">Setup should now be easier (less need for IP
