@@ -4853,7 +4853,9 @@ body.page-home { container-type: inline-size; }
    square ratio; the four variants below opt out (their cells are not square). */
 .gallery:not(.gallery-aspect):not(.thumb-gallery-style):not(.gallery-steps):not(.step-index) .thumb img { aspect-ratio: 1; overflow: hidden; }
 .gallery.gallery-aspect .thumb { aspect-ratio: auto; }
-.gallery .gallerytext { display: block; margin-top: 0.3rem; text-align: center; line-height: 1.3; min-height: 2.6em; }
+/* max-width + overflow-wrap: a long file name has no break point; it must wrap inside its cell, not
+   run into the neighbour captions. */
+.gallery .gallerytext { display: block; max-width: 100%; overflow-wrap: anywhere; margin-top: 0.3rem; text-align: center; line-height: 1.3; min-height: 2.6em; }
 /* a {{nowrap}} caption (e.g. the Architecture labels) must not force its tile wider than the
    uniform cell width above -- inside a gallery caption, let it wrap. */
 .gallery .gallerytext .nowrap { white-space: normal; }
