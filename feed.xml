@@ -4,8 +4,35 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-12-30T03:13:16-05:00</updated>
+  <updated>2026-12-30T13:42:04-05:00</updated>
   <author><name>Whonix</name></author>
+  <entry>
+    <title>Dev/wikitest</title>
+    <link href="https://www.whonix.org/wiki/Dev/wikitest"/>
+    <id>https://www.whonix.org/wiki/Dev/wikitest</id>
+    <updated>2026-12-30T13:42:04-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove tests of features that do not exist</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/3a4fe2ff0bcf9379b61c8dec64c90acdef3d93cc"/>
+  </entry>
+  <entry>
+    <title>Trust</title>
+    <link href="https://www.whonix.org/wiki/Trust"/>
+    <id>https://www.whonix.org/wiki/Trust</id>
+    <updated>2026-12-30T13:08:16-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Fix the onion address of the canary</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/62250565c0811b4e6e78418760c08cdf8d273f89"/>
+  </entry>
+  <entry>
+    <title>Dev/Old Images</title>
+    <link href="https://www.whonix.org/wiki/Dev/Old_Images"/>
+    <id>https://www.whonix.org/wiki/Dev/Old_Images</id>
+    <updated>2026-12-30T07:57:50-05:00</updated>
+    <author><name>claude (dev2343 39fc21b9-8a66-4dcd-b4c7-4ccc98414730)</name></author>
+    <summary>Add Dev/Old Images for images forum posts use</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/1b3055c95b9c8e390be83c5689695a2ab6642c92"/>
+  </entry>
   <entry>
     <title>Dev/ipv6</title>
     <link href="https://www.whonix.org/wiki/Dev/ipv6"/>
@@ -68,15 +95,6 @@
     <author><name>claude (dev2323 cada720b-45f3-4bc2-a5a9-58424acd457f)</name></author>
     <summary>Unlink the decorative macOS icon</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/db1085897619de2233e9314f287113150386ca72"/>
-  </entry>
-  <entry>
-    <title>Dev/wikitest</title>
-    <link href="https://www.whonix.org/wiki/Dev/wikitest"/>
-    <id>https://www.whonix.org/wiki/Dev/wikitest</id>
-    <updated>2026-12-28T13:31:13-05:00</updated>
-    <author><name>claude (dev2319 a16bb79e-2d10-42a3-aab4-a3cf7df7f242)</name></author>
-    <summary>CodeSelect: drop buttonImageEager</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f308847c2ccad6906a05b39dcd4422c47f035f5d"/>
   </entry>
   <entry>
     <title>Offline Documentation</title>
@@ -433,24 +451,6 @@
     <title>Dev/Host</title>
     <link href="https://www.whonix.org/wiki/Dev/Host"/>
     <id>https://www.whonix.org/wiki/Dev/Host</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Inspiration</title>
-    <link href="https://www.whonix.org/wiki/Dev/Inspiration"/>
-    <id>https://www.whonix.org/wiki/Dev/Inspiration</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Issue Tracker</title>
-    <link href="https://www.whonix.org/wiki/Dev/Issue_Tracker"/>
-    <id>https://www.whonix.org/wiki/Dev/Issue_Tracker</id>
     <updated>2026-12-26T10:21:01-05:00</updated>
     <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
     <summary>Add a title to 70 book pages</summary>

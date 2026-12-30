@@ -317,6 +317,9 @@ img.media-figure[width][height] { contain: size; }   /* [width][height]: see .me
    intrinsic sizing (visible); same guard + reason as the .thumbframe / logo-cloud img rules. */
 img.media-sized:not(.media-figure) { overflow: hidden; display: inline-block; }
 img.media-sized:not(.media-figure)[width][height] { contain: size; }
+/* In a table cell: a percentage max-width lets the column squeeze the image far below its size (a
+   100px QR code to 20px), and only while it is loaded. A length does not. */
+.wiki-content :is(td, th) img.media-sized { max-width: calc(100vw - 4rem); }
 /* A DEFAULT-sized content image (no author |width|, so media.py tags no .media-sized, and not a
    standalone-figure .media-figure) still carries baked [width][height] dims but renders inline --
    where contain:size is inert, so a blocked/broken image collapses to the 300x150 broken-img
@@ -568,6 +571,9 @@ a:hover { color: var(--link-hover); text-decoration: underline; text-underline-o
    `.github-link-widget a` would clobber it. The min-width:0 lets the link shrink below its
    content width inside the flex widget so the wrap engages. */
 .github-link-widget > a { min-width: 0; overflow-wrap: anywhere; }
+/* The link's own box is a 24px tap target (WCAG 2.5.8); the negative margin keeps the pill's height.
+   A border, not padding: the list and paragraph link rules above set the padding of some pills. */
+.github-link-widget > a:not(.cell-link-solo) { border-block: 2px solid transparent; margin-block: -2px; }
 .github-link-widget .gh-ctx { color: var(--muted); }
 /* In a table cell the solo-pill anchor has a 24px min-width floor (`.cell-link-solo` below) and the
    cell shrinks to fit, so wrapping a long key breaks it char-by-char into a crushed column. Keep the
@@ -583,7 +589,8 @@ a:hover { color: var(--link-hover); text-decoration: underline; text-underline-o
    STANDALONE tap target, so it needs a >=24x24 CSS-px hit box -- the glyph keeps its small size,
    centred in the box. Sizing the ANCHOR (not the <img>) keeps the box >=24 even before the lazy
    icon loads, which is the real geometry an a11y tap-target check measures. */
-.onion-link {
+.onion-link,
+.extlink-icon {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 24px; min-height: 24px; vertical-align: middle;
 }
@@ -2055,13 +2062,6 @@ blockquote.quotation .blockquote-context img.author-image.logo-banner {
 }
 .code-select.breaklines-style .code, .code-select.breaklines-style {
   width: auto; white-space: pre-line; overflow-wrap: break-word;
-}
-/* The logo button of a plain box stands on its own line; hold its place until app.js adds it.
-   client-js: without script no button comes. */
-.code-select:not(.cs-image) > .cbutton-logo { display: block; }
-.code-select:not(.cs-image) > .cbutton-logo > .cbutton-img { max-width: none; }
-.client-js .code-select[data-button-image-src]:not([data-button-image-src=""], .cs-image, .js-fully-loaded)::before {
-  content: ""; display: block; width: 40px; height: 40px;
 }
 /* Build-time syntax highlighting (Pygments token classes; codeselect lang=). Class-based,
    themed via --hl-* tokens so contrast holds in light AND dark; no inline style, no JS,
@@ -5722,6 +5722,7 @@ html.stage-active.stage-notice-hidden .stage-banner { display: none !important; 
 /* No-JS notice: the pre-paint marks <html class="client-js"> when JS is on, so the
    "works without JavaScript" callout only shows to actual no-JS visitors (no flash). */
 html.client-js .show-for-nojs-only { display: none; }
+html:not(.client-js) .show-for-js-only { display: none; }
 /* Same horizontal gutter as .wiki-content (mobile: padding 0 1rem) so the rounded banner is
    inset from the screen edges instead of bleeding edge-to-edge on phones. Invisible on wide
    screens (the banner is centered + narrower than the viewport there). */

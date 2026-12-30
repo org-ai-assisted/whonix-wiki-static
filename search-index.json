@@ -669,6 +669,11 @@
     "u": "wiki/Dev/News"
   },
   {
+    "d": "Images that no other page of the Whonix wiki shows. Kept because forum posts still show them.",
+    "t": "Dev/Old Images",
+    "u": "wiki/Dev/Old_Images"
+  },
+  {
     "d": "OnionShare in Whonix - Development Notes",
     "img": "media/thumb/OnionShare_logo.png-128.avif?h=bac32af1",
     "t": "Dev/OnionShare",
@@ -1233,6 +1238,11 @@
   },
   {
     "n": 1,
+    "t": "File:210-Banner.png",
+    "u": "wiki/File:210-Banner.png"
+  },
+  {
+    "n": 1,
     "t": "File:22a.png",
     "u": "wiki/File:22a.png"
   },
@@ -1603,6 +1613,11 @@
   },
   {
     "n": 1,
+    "t": "File:Bikeshed law of triviality.png",
+    "u": "wiki/File:Bikeshed_law_of_triviality.png"
+  },
+  {
+    "n": 1,
     "t": "File:Bildschirmfoto vom 2024-10-13 17-42-16.png",
     "u": "wiki/File:Bildschirmfoto_vom_2024-10-13_17-42-16.png"
   },
@@ -1745,6 +1760,11 @@
     "n": 1,
     "t": "File:Chaininganon23234.jpg",
     "u": "wiki/File:Chaininganon23234.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:Changerepositorygui5.png",
+    "u": "wiki/File:Changerepositorygui5.png"
   },
   {
     "n": 1,
@@ -1953,6 +1973,11 @@
   },
   {
     "n": 1,
+    "t": "File:Disablesuidbinary.jpg",
+    "u": "wiki/File:Disablesuidbinary.jpg"
+  },
+  {
+    "n": 1,
     "t": "File:Doileak.png",
     "u": "wiki/File:Doileak.png"
   },
@@ -1960,6 +1985,11 @@
     "n": 1,
     "t": "File:Donate-page.jpg",
     "u": "wiki/File:Donate-page.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:Donate50.png",
+    "u": "wiki/File:Donate50.png"
   },
   {
     "n": 1,
@@ -1990,6 +2020,11 @@
     "n": 1,
     "t": "File:Download-riscv64.jpg",
     "u": "wiki/File:Download-riscv64.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:Download.png",
+    "u": "wiki/File:Download.png"
   },
   {
     "n": 1,
@@ -2073,6 +2108,36 @@
   },
   {
     "n": 1,
+    "t": "File:End-of-year-blue.jpg",
+    "u": "wiki/File:End-of-year-blue.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:End-of-year-green.jpg",
+    "u": "wiki/File:End-of-year-green.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:End-of-year-pause.png",
+    "u": "wiki/File:End-of-year-pause.png"
+  },
+  {
+    "n": 1,
+    "t": "File:End-of-year-play.png",
+    "u": "wiki/File:End-of-year-play.png"
+  },
+  {
+    "n": 1,
+    "t": "File:End-of-year-times.png",
+    "u": "wiki/File:End-of-year-times.png"
+  },
+  {
+    "n": 1,
+    "t": "File:End-of-year-yellow.jpg",
+    "u": "wiki/File:End-of-year-yellow.jpg"
+  },
+  {
+    "n": 1,
     "t": "File:Enterfullscreenkvm.png",
     "u": "wiki/File:Enterfullscreenkvm.png"
   },
@@ -2130,6 +2195,11 @@
     "n": 1,
     "t": "File:Faq.jpg",
     "u": "wiki/File:Faq.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:Feed-icon.jpeg",
+    "u": "wiki/File:Feed-icon.jpeg"
   },
   {
     "n": 1,
@@ -2240,6 +2310,31 @@
     "n": 1,
     "t": "File:Green-turtle-icon-on-VirtualBox-Windows-11.jpg",
     "u": "wiki/File:Green-turtle-icon-on-VirtualBox-Windows-11.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:Grub logo.png",
+    "u": "wiki/File:Grub_logo.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Grub-live mode indicator in debian.cleaned.png",
+    "u": "wiki/File:Grub-live_mode_indicator_in_debian.cleaned.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Grub-live mode indicator in kicksecure.cleaned.png",
+    "u": "wiki/File:Grub-live_mode_indicator_in_kicksecure.cleaned.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Grub-persistent mode indicator in debian.cleaned.png",
+    "u": "wiki/File:Grub-persistent_mode_indicator_in_debian.cleaned.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Grub-persistent mode indicator in kicksecure.cleaned.png",
+    "u": "wiki/File:Grub-persistent_mode_indicator_in_kicksecure.cleaned.png"
   },
   {
     "n": 1,
@@ -2448,6 +2543,11 @@
   },
   {
     "n": 1,
+    "t": "File:Important.png",
+    "u": "wiki/File:Important.png"
+  },
+  {
+    "n": 1,
     "t": "File:Impossible-captcha-recaptcha.png",
     "u": "wiki/File:Impossible-captcha-recaptcha.png"
   },
@@ -2528,6 +2628,11 @@
   },
   {
     "n": 1,
+    "t": "File:Kgpg key imported new.png",
+    "u": "wiki/File:Kgpg_key_imported_new.png"
+  },
+  {
+    "n": 1,
     "t": "File:Kicksecure-basic-logo.png",
     "u": "wiki/File:Kicksecure-basic-logo.png"
   },
@@ -2563,8 +2668,18 @@
   },
   {
     "n": 1,
+    "t": "File:Kleopatra not enough information to check signature validity.png",
+    "u": "wiki/File:Kleopatra_not_enough_information_to_check_signature_validity.png"
+  },
+  {
+    "n": 1,
     "t": "File:Kvm-new-logo.png",
     "u": "wiki/File:Kvm-new-logo.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Kvm-new-logo.svg.png",
+    "u": "wiki/File:Kvm-new-logo.svg.png"
   },
   {
     "n": 1,
@@ -2610,6 +2725,11 @@
     "n": 1,
     "t": "File:Live Mode 2.png",
     "u": "wiki/File:Live_Mode_2.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Live boot cropped more.png",
+    "u": "wiki/File:Live_boot_cropped_more.png"
   },
   {
     "n": 1,
@@ -2718,6 +2838,11 @@
   },
   {
     "n": 1,
+    "t": "File:Mobile-1231889640.jpg",
+    "u": "wiki/File:Mobile-1231889640.jpg"
+  },
+  {
+    "n": 1,
     "t": "File:Monero-symbol-1280.png",
     "u": "wiki/File:Monero-symbol-1280.png"
   },
@@ -2730,6 +2855,11 @@
     "n": 1,
     "t": "File:Monerogui.png",
     "u": "wiki/File:Monerogui.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Mountoptions.jpg",
+    "u": "wiki/File:Mountoptions.jpg"
   },
   {
     "n": 1,
@@ -2953,6 +3083,11 @@
   },
   {
     "n": 1,
+    "t": "File:P lkrg2.png",
+    "u": "wiki/File:P_lkrg2.png"
+  },
+  {
+    "n": 1,
     "t": "File:Page-homepage-preview.jpg",
     "u": "wiki/File:Page-homepage-preview.jpg"
   },
@@ -2970,6 +3105,21 @@
     "n": 1,
     "t": "File:Paypal-credit-card-logos-twitter.jpg",
     "u": "wiki/File:Paypal-credit-card-logos-twitter.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:Persistent boot.png",
+    "u": "wiki/File:Persistent_boot.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Pgp-inline.png",
+    "u": "wiki/File:Pgp-inline.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Pgp-mime.png",
+    "u": "wiki/File:Pgp-mime.png"
   },
   {
     "n": 1,
@@ -3278,6 +3428,11 @@
   },
   {
     "n": 1,
+    "t": "File:Screenshot arm page1 cropped.png",
+    "u": "wiki/File:Screenshot_arm_page1_cropped.png"
+  },
+  {
+    "n": 1,
     "t": "File:Scurltorbrowser.png",
     "u": "wiki/File:Scurltorbrowser.png"
   },
@@ -3355,6 +3510,11 @@
     "n": 1,
     "t": "File:Sharefiletwo.png",
     "u": "wiki/File:Sharefiletwo.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Shield.png",
+    "u": "wiki/File:Shield.png"
   },
   {
     "n": 1,
@@ -3645,6 +3805,11 @@
     "n": 1,
     "t": "File:Testschecklist.png",
     "u": "wiki/File:Testschecklist.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Text x patch.png",
+    "u": "wiki/File:Text_x_patch.png"
   },
   {
     "n": 1,
@@ -3948,6 +4113,16 @@
   },
   {
     "n": 1,
+    "t": "File:Tor Browser Internal Updater About Tor.png",
+    "u": "wiki/File:Tor_Browser_Internal_Updater_About_Tor.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Tor Browser Tor Button Update Notification.png",
+    "u": "wiki/File:Tor_Browser_Tor_Button_Update_Notification.png"
+  },
+  {
+    "n": 1,
     "t": "File:Tor Browser connect to tor.png",
     "u": "wiki/File:Tor_Browser_connect_to_tor.png"
   },
@@ -4043,6 +4218,11 @@
   },
   {
     "n": 1,
+    "t": "File:TorBOX Concept.jpg",
+    "u": "wiki/File:TorBOX_Concept.jpg"
+  },
+  {
+    "n": 1,
     "t": "File:TorControl12312.png",
     "u": "wiki/File:TorControl12312.png"
   },
@@ -4128,6 +4308,16 @@
   },
   {
     "n": 1,
+    "t": "File:True.png",
+    "u": "wiki/File:True.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Tux.png",
+    "u": "wiki/File:Tux.png"
+  },
+  {
+    "n": 1,
     "t": "File:Typing-fingerprint.jpg",
     "u": "wiki/File:Typing-fingerprint.jpg"
   },
@@ -4145,6 +4335,11 @@
     "n": 1,
     "t": "File:Unsupported.jpg",
     "u": "wiki/File:Unsupported.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:Untrustedrootaccess.jpg",
+    "u": "wiki/File:Untrustedrootaccess.jpg"
   },
   {
     "n": 1,
@@ -4353,6 +4548,11 @@
   },
   {
     "n": 1,
+    "t": "File:Whonix News Blog opened offline created by adrelanos.png",
+    "u": "wiki/File:Whonix_News_Blog_opened_offline_created_by_adrelanos.png"
+  },
+  {
+    "n": 1,
     "t": "File:Whonix Oracle VM VirtualBox Manager.png",
     "u": "wiki/File:Whonix_Oracle_VM_VirtualBox_Manager.png"
   },
@@ -4463,6 +4663,11 @@
   },
   {
     "n": 1,
+    "t": "File:Whonix logo600x321.png",
+    "u": "wiki/File:Whonix_logo600x321.png"
+  },
+  {
+    "n": 1,
     "t": "File:Whonix main logo bottle.jpg",
     "u": "wiki/File:Whonix_main_logo_bottle.jpg"
   },
@@ -4485,6 +4690,11 @@
     "n": 1,
     "t": "File:Whonix main logo with laptop running whonix.jpeg",
     "u": "wiki/File:Whonix_main_logo_with_laptop_running_whonix.jpeg"
+  },
+  {
+    "n": 1,
+    "t": "File:Whonix old logo.png",
+    "u": "wiki/File:Whonix_old_logo.png"
   },
   {
     "n": 1,
@@ -4515,6 +4725,11 @@
     "n": 1,
     "t": "File:Whonix sticker cyphermarket.png",
     "u": "wiki/File:Whonix_sticker_cyphermarket.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Whonix tzdata question.png",
+    "u": "wiki/File:Whonix_tzdata_question.png"
   },
   {
     "n": 1,
@@ -4610,6 +4825,11 @@
     "n": 1,
     "t": "File:Whonix-Workstation-Xfce.png",
     "u": "wiki/File:Whonix-Workstation-Xfce.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Whonix-XFCE-screen-resolution-bug-after-workaround.jpeg",
+    "u": "wiki/File:Whonix-XFCE-screen-resolution-bug-after-workaround.jpeg"
   },
   {
     "n": 1,
@@ -4753,6 +4973,11 @@
   },
   {
     "n": 1,
+    "t": "File:Whonix-tor.svg.png",
+    "u": "wiki/File:Whonix-tor.svg.png"
+  },
+  {
+    "n": 1,
     "t": "File:Whonix-vbox-internal.png",
     "u": "wiki/File:Whonix-vbox-internal.png"
   },
@@ -4780,6 +5005,11 @@
     "n": 1,
     "t": "File:Whonix-workstation-persistent-mode-sysmaint-session-qubes.png",
     "u": "wiki/File:Whonix-workstation-persistent-mode-sysmaint-session-qubes.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Whonix.jpg",
+    "u": "wiki/File:Whonix.jpg"
   },
   {
     "n": 1,
@@ -4878,6 +5108,11 @@
   },
   {
     "n": 1,
+    "t": "File:Windows logo - 2012.svg.png",
+    "u": "wiki/File:Windows_logo_-_2012.svg.png"
+  },
+  {
+    "n": 1,
     "t": "File:Without-tor-https.png",
     "u": "wiki/File:Without-tor-https.png"
   },
@@ -4905,6 +5140,11 @@
     "n": 1,
     "t": "File:Workstation Xfce full.png",
     "u": "wiki/File:Workstation_Xfce_full.png"
+  },
+  {
+    "n": 1,
+    "t": "File:Writing to tty1 by adrelanos.png",
+    "u": "wiki/File:Writing_to_tty1_by_adrelanos.png"
   },
   {
     "n": 1,

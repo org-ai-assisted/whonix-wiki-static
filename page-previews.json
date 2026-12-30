@@ -439,6 +439,10 @@
     "d": "Development Notes about Whonix News and the Whonix News File Format",
     "t": "Dev/News"
   },
+  "wiki/Dev/Old_Images": {
+    "d": "Images that no other page of the Whonix wiki shows. Kept because forum posts still show them.",
+    "t": "Dev/Old Images"
+  },
   "wiki/Dev/OnionShare": {
     "d": "OnionShare in Whonix - Development Notes",
     "t": "Dev/OnionShare"

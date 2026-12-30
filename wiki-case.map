@@ -232,6 +232,7 @@
 "/wiki/Dev/Network_Manager" "/wiki/Dev/Network_Manager";
 "/wiki/Dev/News" "/wiki/Dev/News";
 "/wiki/Dev/Old_Changelog" "/wiki/Dev/Old_Changelog";
+"/wiki/Dev/Old_Images" "/wiki/Dev/Old_Images";
 "/wiki/Dev/OnionShare" "/wiki/Dev/OnionShare";
 "/wiki/Dev/OpenPGP_Signed_Website" "/wiki/Dev/OpenPGP_Signed_Website";
 "/wiki/Dev/Operating_System" "/wiki/Dev/Operating_System";
@@ -378,7 +379,6 @@
 "/wiki/File:Installationofwhonixusb123143.jpg" "/wiki/File:Installationofwhonixusb123143.jpg";
 "/wiki/File:Monero_donate_whonix.png" "/wiki/File:Monero_donate_whonix.png";
 "/wiki/File:Qubes-Whonix-Gateway_TemplateVM_Qubes_VM_Manager_Settings.png" "/wiki/File:Qubes-Whonix-Gateway_TemplateVM_Qubes_VM_Manager_Settings.png";
-"/wiki/File:Whonix_old_logo.png" "/wiki/File:Whonix_old_logo.png";
 "/wiki/File_Sharing" "/wiki/File_Sharing";
 "/wiki/File_Transfer" "/wiki/File_Transfer";
 "/wiki/Fingerprint" "/wiki/Fingerprint";

@@ -1,5 +1,5 @@
 {
-  "build_id": "478ec845:ce380091:1797465600",
+  "build_id": "d3f515b9:3a4fe2ff:1797465600",
   "complete": true,
   "pages": [
     "/",
@@ -121,6 +121,7 @@
     "/wiki/Dev/Multiple_Workstations",
     "/wiki/Dev/Network_Manager",
     "/wiki/Dev/News",
+    "/wiki/Dev/Old_Images",
     "/wiki/Dev/OnionShare",
     "/wiki/Dev/Operating_System",
     "/wiki/Dev/Porting",
