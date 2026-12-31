@@ -4,16 +4,259 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-12-30T13:42:04-05:00</updated>
+  <updated>2026-12-31T05:27:47-05:00</updated>
   <author><name>Whonix</name></author>
   <entry>
     <title>Dev/wikitest</title>
     <link href="https://www.whonix.org/wiki/Dev/wikitest"/>
     <id>https://www.whonix.org/wiki/Dev/wikitest</id>
-    <updated>2026-12-30T13:42:04-05:00</updated>
+    <updated>2026-12-31T05:27:47-05:00</updated>
+    <author><name>claude (dev2354 3a6f5835-379f-4d32-9313-df5e1d85737f)</name></author>
+    <summary>Use the PNG of the logo in the SVG tests</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/d5d74613714bb9776a7c8bbf75be53ce88d17f8c"/>
+  </entry>
+  <entry>
+    <title>Support</title>
+    <link href="https://www.whonix.org/wiki/Support"/>
+    <id>https://www.whonix.org/wiki/Support</id>
+    <updated>2026-12-31T01:57:12-05:00</updated>
     <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
-    <summary>Remove tests of features that do not exist</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/3a4fe2ff0bcf9379b61c8dec64c90acdef3d93cc"/>
+    <summary>Put the forum links of Support into sentences</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/55350ca3baab7eb0139d1a6166ea8a701c5a1731"/>
+  </entry>
+  <entry>
+    <title>About</title>
+    <link href="https://www.whonix.org/wiki/About"/>
+    <id>https://www.whonix.org/wiki/About</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Dev/Windows Installer/OLD</title>
+    <link href="https://www.whonix.org/wiki/Dev/Windows_Installer/OLD"/>
+    <id>https://www.whonix.org/wiki/Dev/Windows_Installer/OLD</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Features</title>
+    <link href="https://www.whonix.org/wiki/Features"/>
+    <id>https://www.whonix.org/wiki/Features</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Homepage</title>
+    <link href="https://www.whonix.org/"/>
+    <id>https://www.whonix.org/</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Host Operating System Selection</title>
+    <link href="https://www.whonix.org/wiki/Host_Operating_System_Selection"/>
+    <id>https://www.whonix.org/wiki/Host_Operating_System_Selection</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Hosting Location Hidden Services</title>
+    <link href="https://www.whonix.org/wiki/Hosting_Location_Hidden_Services"/>
+    <id>https://www.whonix.org/wiki/Hosting_Location_Hidden_Services</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>KVM</title>
+    <link href="https://www.whonix.org/wiki/KVM"/>
+    <id>https://www.whonix.org/wiki/KVM</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>MacOS</title>
+    <link href="https://www.whonix.org/wiki/MacOS"/>
+    <id>https://www.whonix.org/wiki/MacOS</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Network Time Synchronization</title>
+    <link href="https://www.whonix.org/wiki/Network_Time_Synchronization"/>
+    <id>https://www.whonix.org/wiki/Network_Time_Synchronization</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Offline Documentation</title>
+    <link href="https://www.whonix.org/wiki/Offline_Documentation"/>
+    <id>https://www.whonix.org/wiki/Offline_Documentation</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Other Operating Systems</title>
+    <link href="https://www.whonix.org/wiki/Other_Operating_Systems"/>
+    <id>https://www.whonix.org/wiki/Other_Operating_Systems</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Qubes</title>
+    <link href="https://www.whonix.org/wiki/Qubes"/>
+    <id>https://www.whonix.org/wiki/Qubes</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>RAM</title>
+    <link href="https://www.whonix.org/wiki/RAM"/>
+    <id>https://www.whonix.org/wiki/RAM</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Timezone</title>
+    <link href="https://www.whonix.org/wiki/Timezone"/>
+    <id>https://www.whonix.org/wiki/Timezone</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Tor Browser</title>
+    <link href="https://www.whonix.org/wiki/Tor_Browser"/>
+    <id>https://www.whonix.org/wiki/Tor_Browser</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Troubleshooting</title>
+    <link href="https://www.whonix.org/wiki/Troubleshooting"/>
+    <id>https://www.whonix.org/wiki/Troubleshooting</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Users of Whonix</title>
+    <link href="https://www.whonix.org/wiki/Users_of_Whonix"/>
+    <id>https://www.whonix.org/wiki/Users_of_Whonix</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Whonix versus Proxies</title>
+    <link href="https://www.whonix.org/wiki/Whonix_versus_Proxies"/>
+    <id>https://www.whonix.org/wiki/Whonix_versus_Proxies</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Whonix versus VPNs</title>
+    <link href="https://www.whonix.org/wiki/Whonix_versus_VPNs"/>
+    <id>https://www.whonix.org/wiki/Whonix_versus_VPNs</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Why does Whonix use Tor</title>
+    <link href="https://www.whonix.org/wiki/Why_does_Whonix_use_Tor"/>
+    <id>https://www.whonix.org/wiki/Why_does_Whonix_use_Tor</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Windows Quick Start Testers Only Version</title>
+    <link href="https://www.whonix.org/wiki/Windows_Quick_Start_Testers_Only_Version"/>
+    <id>https://www.whonix.org/wiki/Windows_Quick_Start_Testers_Only_Version</id>
+    <updated>2026-12-31T01:19:30-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Remove styling classes and options without effect</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
+  </entry>
+  <entry>
+    <title>Dev/Download Wizard</title>
+    <link href="https://www.whonix.org/wiki/Dev/Download_Wizard"/>
+    <id>https://www.whonix.org/wiki/Dev/Download_Wizard</id>
+    <updated>2026-12-30T23:46:50-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Fix wiki markup that shows as text</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f580b9b67cc14c7fcb7328932f76d2210f18915d"/>
+  </entry>
+  <entry>
+    <title>Dev/KVM</title>
+    <link href="https://www.whonix.org/wiki/Dev/KVM"/>
+    <id>https://www.whonix.org/wiki/Dev/KVM</id>
+    <updated>2026-12-30T23:46:50-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Fix wiki markup that shows as text</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f580b9b67cc14c7fcb7328932f76d2210f18915d"/>
+  </entry>
+  <entry>
+    <title>Dev/News</title>
+    <link href="https://www.whonix.org/wiki/Dev/News"/>
+    <id>https://www.whonix.org/wiki/Dev/News</id>
+    <updated>2026-12-30T23:46:50-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Fix wiki markup that shows as text</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f580b9b67cc14c7fcb7328932f76d2210f18915d"/>
+  </entry>
+  <entry>
+    <title>Documentation</title>
+    <link href="https://www.whonix.org/wiki/Documentation"/>
+    <id>https://www.whonix.org/wiki/Documentation</id>
+    <updated>2026-12-30T23:46:50-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Fix wiki markup that shows as text</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f580b9b67cc14c7fcb7328932f76d2210f18915d"/>
+  </entry>
+  <entry>
+    <title>PyLRU</title>
+    <link href="https://www.whonix.org/wiki/PyLRU"/>
+    <id>https://www.whonix.org/wiki/PyLRU</id>
+    <updated>2026-12-30T23:46:50-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Fix wiki markup that shows as text</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/f580b9b67cc14c7fcb7328932f76d2210f18915d"/>
   </entry>
   <entry>
     <title>Trust</title>
@@ -70,15 +313,6 @@
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/0ffc2d00de9ff57cb0a2b4916518bf1555f80c61"/>
   </entry>
   <entry>
-    <title>Tor Browser</title>
-    <link href="https://www.whonix.org/wiki/Tor_Browser"/>
-    <id>https://www.whonix.org/wiki/Tor_Browser</id>
-    <updated>2026-12-29T05:48:15-05:00</updated>
-    <author><name>claude (dev2321 8f28715d-7398-42e2-aa94-5a942e61f7fa)</name></author>
-    <summary>Tor Browser noexec: Disposables are affected</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/d7ba1573d02cd515dafe87bbd332f32598283c4b"/>
-  </entry>
-  <entry>
     <title>Tor Browser/Advanced Users</title>
     <link href="https://www.whonix.org/wiki/Tor_Browser/Advanced_Users"/>
     <id>https://www.whonix.org/wiki/Tor_Browser/Advanced_Users</id>
@@ -95,15 +329,6 @@
     <author><name>claude (dev2323 cada720b-45f3-4bc2-a5a9-58424acd457f)</name></author>
     <summary>Unlink the decorative macOS icon</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/db1085897619de2233e9314f287113150386ca72"/>
-  </entry>
-  <entry>
-    <title>Offline Documentation</title>
-    <link href="https://www.whonix.org/wiki/Offline_Documentation"/>
-    <id>https://www.whonix.org/wiki/Offline_Documentation</id>
-    <updated>2026-12-28T07:20:33-05:00</updated>
-    <author><name>claude (dev2315 65cd3cc7-8e35-4204-8ce1-706cf41e0d62)</name></author>
-    <summary>Offline docs: search now works from disk</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/72ae0a44f16be7a8d0b26b99532d20c46878a615"/>
   </entry>
   <entry>
     <title>Tor</title>
@@ -160,15 +385,6 @@
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e4b7efa0edcd52243139973a1af2adf2f268fccc"/>
   </entry>
   <entry>
-    <title>Dev/KVM</title>
-    <link href="https://www.whonix.org/wiki/Dev/KVM"/>
-    <id>https://www.whonix.org/wiki/Dev/KVM</id>
-    <updated>2026-12-28T04:53:47-05:00</updated>
-    <author><name>claude (dev2314 f370ebcd-15a1-4032-a9e2-ac55c969ad47)</name></author>
-    <summary>Use one template for the archive.today domain</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e4b7efa0edcd52243139973a1af2adf2f268fccc"/>
-  </entry>
-  <entry>
     <title>Dev/Operating System</title>
     <link href="https://www.whonix.org/wiki/Dev/Operating_System"/>
     <id>https://www.whonix.org/wiki/Dev/Operating_System</id>
@@ -199,15 +415,6 @@
     <title>Geo-blocking</title>
     <link href="https://www.whonix.org/wiki/Geo-blocking"/>
     <id>https://www.whonix.org/wiki/Geo-blocking</id>
-    <updated>2026-12-28T04:53:47-05:00</updated>
-    <author><name>claude (dev2314 f370ebcd-15a1-4032-a9e2-ac55c969ad47)</name></author>
-    <summary>Use one template for the archive.today domain</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e4b7efa0edcd52243139973a1af2adf2f268fccc"/>
-  </entry>
-  <entry>
-    <title>KVM</title>
-    <link href="https://www.whonix.org/wiki/KVM"/>
-    <id>https://www.whonix.org/wiki/KVM</id>
     <updated>2026-12-28T04:53:47-05:00</updated>
     <author><name>claude (dev2314 f370ebcd-15a1-4032-a9e2-ac55c969ad47)</name></author>
     <summary>Use one template for the archive.today domain</summary>
@@ -248,212 +455,5 @@
     <author><name>claude (dev2314 f370ebcd-15a1-4032-a9e2-ac55c969ad47)</name></author>
     <summary>Use one template for the archive.today domain</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e4b7efa0edcd52243139973a1af2adf2f268fccc"/>
-  </entry>
-  <entry>
-    <title>Whonix versus VPNs</title>
-    <link href="https://www.whonix.org/wiki/Whonix_versus_VPNs"/>
-    <id>https://www.whonix.org/wiki/Whonix_versus_VPNs</id>
-    <updated>2026-12-28T04:53:47-05:00</updated>
-    <author><name>claude (dev2314 f370ebcd-15a1-4032-a9e2-ac55c969ad47)</name></author>
-    <summary>Use one template for the archive.today domain</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e4b7efa0edcd52243139973a1af2adf2f268fccc"/>
-  </entry>
-  <entry>
-    <title>Dev/VirtualBox</title>
-    <link href="https://www.whonix.org/wiki/Dev/VirtualBox"/>
-    <id>https://www.whonix.org/wiki/Dev/VirtualBox</id>
-    <updated>2026-12-28T02:52:14-05:00</updated>
-    <author><name>claude (dev2306 d5d1ce6e-fc5c-428e-be04-898c38d3d6c0)</name></author>
-    <summary>Document VirtualBox AI posting policy</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/1f44f3bf3482ec0b67f3571e35db06c321ea980d"/>
-  </entry>
-  <entry>
-    <title>Docker</title>
-    <link href="https://www.whonix.org/wiki/Docker"/>
-    <id>https://www.whonix.org/wiki/Docker</id>
-    <updated>2026-12-27T07:13:10-05:00</updated>
-    <author><name>claude (dev2290 e6f826cc-811c-47e9-adde-0bbe019bbcd0)</name></author>
-    <summary>Fix sysctl override file, link Docker issue</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/6e62d592b1bcade1f3236120bdfa5c91db2726be"/>
-  </entry>
-  <entry>
-    <title>Whonix-Workstation Security Hardening</title>
-    <link href="https://www.whonix.org/wiki/Whonix-Workstation_Security_Hardening"/>
-    <id>https://www.whonix.org/wiki/Whonix-Workstation_Security_Hardening</id>
-    <updated>2026-12-27T07:13:10-05:00</updated>
-    <author><name>claude (dev2290 e6f826cc-811c-47e9-adde-0bbe019bbcd0)</name></author>
-    <summary>Fix sysctl override file, link Docker issue</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/6e62d592b1bcade1f3236120bdfa5c91db2726be"/>
-  </entry>
-  <entry>
-    <title>Terms of Service</title>
-    <link href="https://www.whonix.org/wiki/Terms_of_Service"/>
-    <id>https://www.whonix.org/wiki/Terms_of_Service</id>
-    <updated>2026-12-26T11:04:35-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Put the Terms of Service title above its text</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/350913e92a4aa982adadb41d9a5914a89395e754"/>
-  </entry>
-  <entry>
-    <title>Advanced Deanonymization Attacks</title>
-    <link href="https://www.whonix.org/wiki/Advanced_Deanonymization_Attacks"/>
-    <id>https://www.whonix.org/wiki/Advanced_Deanonymization_Attacks</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Advanced Security Guide Introduction</title>
-    <link href="https://www.whonix.org/wiki/Advanced_Security_Guide_Introduction"/>
-    <id>https://www.whonix.org/wiki/Advanced_Security_Guide_Introduction</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Anon Connection Wizard</title>
-    <link href="https://www.whonix.org/wiki/Anon_Connection_Wizard"/>
-    <id>https://www.whonix.org/wiki/Anon_Connection_Wizard</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>BitMessage</title>
-    <link href="https://www.whonix.org/wiki/BitMessage"/>
-    <id>https://www.whonix.org/wiki/BitMessage</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Browser Tests</title>
-    <link href="https://www.whonix.org/wiki/Browser_Tests"/>
-    <id>https://www.whonix.org/wiki/Browser_Tests</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Changelog</title>
-    <link href="https://www.whonix.org/wiki/Changelog"/>
-    <id>https://www.whonix.org/wiki/Changelog</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Comparison Of Package Managers</title>
-    <link href="https://www.whonix.org/wiki/Comparison_Of_Package_Managers"/>
-    <id>https://www.whonix.org/wiki/Comparison_Of_Package_Managers</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Advanced Deanonymization Attacks</title>
-    <link href="https://www.whonix.org/wiki/Dev/Advanced_Deanonymization_Attacks"/>
-    <id>https://www.whonix.org/wiki/Dev/Advanced_Deanonymization_Attacks</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Archived Discussions</title>
-    <link href="https://www.whonix.org/wiki/Dev/Archived_Discussions"/>
-    <id>https://www.whonix.org/wiki/Dev/Archived_Discussions</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/DHCP</title>
-    <link href="https://www.whonix.org/wiki/Dev/DHCP"/>
-    <id>https://www.whonix.org/wiki/Dev/DHCP</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Download Statistics</title>
-    <link href="https://www.whonix.org/wiki/Dev/Download_Statistics"/>
-    <id>https://www.whonix.org/wiki/Dev/Download_Statistics</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Download Wizard</title>
-    <link href="https://www.whonix.org/wiki/Dev/Download_Wizard"/>
-    <id>https://www.whonix.org/wiki/Dev/Download_Wizard</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Firefox Add-On</title>
-    <link href="https://www.whonix.org/wiki/Dev/Firefox_Add-On"/>
-    <id>https://www.whonix.org/wiki/Dev/Firefox_Add-On</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Firewall Unload</title>
-    <link href="https://www.whonix.org/wiki/Dev/Firewall_Unload"/>
-    <id>https://www.whonix.org/wiki/Dev/Firewall_Unload</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/GNOME</title>
-    <link href="https://www.whonix.org/wiki/Dev/GNOME"/>
-    <id>https://www.whonix.org/wiki/Dev/GNOME</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Gajim</title>
-    <link href="https://www.whonix.org/wiki/Dev/Gajim"/>
-    <id>https://www.whonix.org/wiki/Dev/Gajim</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Gateway</title>
-    <link href="https://www.whonix.org/wiki/Dev/Gateway"/>
-    <id>https://www.whonix.org/wiki/Dev/Gateway</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
-  </entry>
-  <entry>
-    <title>Dev/Host</title>
-    <link href="https://www.whonix.org/wiki/Dev/Host"/>
-    <id>https://www.whonix.org/wiki/Dev/Host</id>
-    <updated>2026-12-26T10:21:01-05:00</updated>
-    <author><name>claude (dev2283 fb8c111f-37a4-4a1b-86f7-78b1100b5a45)</name></author>
-    <summary>Add a title to 70 book pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/5fdcfda33780bc77b21de92c57420551db86a44b"/>
   </entry>
 </feed>
