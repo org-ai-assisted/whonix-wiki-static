@@ -117,14 +117,13 @@
   // the rest of the page. Idempotent when the pre-paint did run.
   // Runs immediately (not deferred to DOMContentLoaded) to minimize any flash.
   function applyStoredTheme() {
-    try {
-      var t = localStorage.getItem(LS_THEME);
-      var root = document.documentElement;
-      if (t === "dark" || (!t && matchMedia("(prefers-color-scheme:dark)").matches))
-        root.setAttribute("data-theme", "dark");
-      else if (t === "light")
-        root.setAttribute("data-theme", "light");
-    } catch (err) {}
+    var t = null;
+    try { t = localStorage.getItem(LS_THEME); } catch (err) {}
+    var root = document.documentElement;
+    if (t === "dark" || (!t && matchMedia("(prefers-color-scheme:dark)").matches))
+      root.setAttribute("data-theme", "dark");
+    else if (t === "light")
+      root.setAttribute("data-theme", "light");
   }
   applyStoredTheme();
 
@@ -1778,6 +1777,13 @@
       if (e.target.classList.contains("underlay") || (e.target.closest && e.target.closest(".mm-close"))) {
         close();
       }
+    });
+    // A link to a spot on this page (a footnote in an expanded table): the target is behind the modal.
+    // On window, so that a handler that uses the click for something else has already cancelled it.
+    window.addEventListener("click", function (e) {
+      if (!active || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      var a = e.target.closest(".mini-modal a[href]");
+      if (a && a.hash && a.href.split("#")[0] === location.href.split("#")[0]) close();
     });
     var triggers = document.querySelectorAll("[data-modal-open]");
     for (var i = 0; i < triggers.length; i++) {
