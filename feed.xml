@@ -4,8 +4,35 @@
   <link rel="self" href="https://www.whonix.org/feed.xml"/>
   <link href="https://www.whonix.org/"/>
   <id>https://www.whonix.org/feed.xml</id>
-  <updated>2026-12-31T05:27:47-05:00</updated>
+  <updated>2026-12-31T15:25:54-05:00</updated>
   <author><name>Whonix</name></author>
+  <entry>
+    <title>Other Operating Systems</title>
+    <link href="https://www.whonix.org/wiki/Other_Operating_Systems"/>
+    <id>https://www.whonix.org/wiki/Other_Operating_Systems</id>
+    <updated>2026-12-31T15:25:54-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Keep the old anchor of the Windows heading</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/303a8aae26a646e5e4ae85113134ec8af4e46805"/>
+  </entry>
+  <entry>
+    <title>Tunnels/Connecting to SSH before Tor</title>
+    <link href="https://www.whonix.org/wiki/Tunnels/Connecting_to_SSH_before_Tor"/>
+    <id>https://www.whonix.org/wiki/Tunnels/Connecting_to_SSH_before_Tor</id>
+    <updated>2026-12-31T13:29:17-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Link platform tabs by name, not by number</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e9259c88ecfb4c954c20fc62b0583bb7bb1afea4"/>
+  </entry>
+  <entry>
+    <title>Design</title>
+    <link href="https://www.whonix.org/wiki/Design"/>
+    <id>https://www.whonix.org/wiki/Design</id>
+    <updated>2026-12-31T12:39:27-05:00</updated>
+    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
+    <summary>Redirect Dev/CSS to Dev/mediawiki</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/c7c815dfff33073d2944e3fecbc66395c482b387"/>
+  </entry>
   <entry>
     <title>Dev/wikitest</title>
     <link href="https://www.whonix.org/wiki/Dev/wikitest"/>
@@ -109,15 +136,6 @@
     <title>Offline Documentation</title>
     <link href="https://www.whonix.org/wiki/Offline_Documentation"/>
     <id>https://www.whonix.org/wiki/Offline_Documentation</id>
-    <updated>2026-12-31T01:19:30-05:00</updated>
-    <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
-    <summary>Remove styling classes and options without effect</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/36e83cfc4f6bda4ddcf61950d7ab37d0ab68d1e5"/>
-  </entry>
-  <entry>
-    <title>Other Operating Systems</title>
-    <link href="https://www.whonix.org/wiki/Other_Operating_Systems"/>
-    <id>https://www.whonix.org/wiki/Other_Operating_Systems</id>
     <updated>2026-12-31T01:19:30-05:00</updated>
     <author><name>claude (dev2351 b2d58016-40fe-4325-b495-317539be2ad7)</name></author>
     <summary>Remove styling classes and options without effect</summary>
@@ -433,24 +451,6 @@
     <title>Media Mentions</title>
     <link href="https://www.whonix.org/wiki/Media_Mentions"/>
     <id>https://www.whonix.org/wiki/Media_Mentions</id>
-    <updated>2026-12-28T04:53:47-05:00</updated>
-    <author><name>claude (dev2314 f370ebcd-15a1-4032-a9e2-ac55c969ad47)</name></author>
-    <summary>Use one template for the archive.today domain</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e4b7efa0edcd52243139973a1af2adf2f268fccc"/>
-  </entry>
-  <entry>
-    <title>Nymservers</title>
-    <link href="https://www.whonix.org/wiki/Nymservers"/>
-    <id>https://www.whonix.org/wiki/Nymservers</id>
-    <updated>2026-12-28T04:53:47-05:00</updated>
-    <author><name>claude (dev2314 f370ebcd-15a1-4032-a9e2-ac55c969ad47)</name></author>
-    <summary>Use one template for the archive.today domain</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/whonix-wiki-backup/commit/e4b7efa0edcd52243139973a1af2adf2f268fccc"/>
-  </entry>
-  <entry>
-    <title>Onion Services</title>
-    <link href="https://www.whonix.org/wiki/Onion_Services"/>
-    <id>https://www.whonix.org/wiki/Onion_Services</id>
     <updated>2026-12-28T04:53:47-05:00</updated>
     <author><name>claude (dev2314 f370ebcd-15a1-4032-a9e2-ac55c969ad47)</name></author>
     <summary>Use one template for the archive.today domain</summary>
